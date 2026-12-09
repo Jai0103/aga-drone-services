@@ -1,8 +1,84 @@
 <script setup lang="ts">
-import type { Service } from '../data/services'
-defineProps<{ service: Service }>()
+import {
+  Camera,
+  Focus,
+  Building2,
+  Layers3,
+  ScanEye,
+  Droplets,
+  Check,
+} from "@lucide/vue";
+import type { Service } from "../data/services";
+import { details } from "../data/serviceDetails";
+defineProps<{ service: Service }>();
+const applicationIcons = [Camera, Focus, Building2, Layers3];
+const monitoringIcons = [ScanEye, Droplets, Focus, Layers3];
 </script>
 <template>
-  <section id="capabilities" class="section"><div class="wrap"><div class="intro-grid" data-reveal><p class="eyebrow">A clearer view of your business</p><h2>{{ service.intro }}</h2></div><div class="capability-grid"><article v-for="item in service.applications" :key="item.title" data-reveal><h3>{{ item.title }}</h3><p>{{ item.text }}</p></article></div></div></section>
-  <section class="section dark-section"><div class="wrap outcomes-grid"><div data-reveal><p class="eyebrow">Built around your brief</p><h2>{{ service.benefit }}</h2><ul class="benefit-list"><li v-for="benefit in service.benefits" :key="benefit">{{ benefit }}</li></ul></div><div class="deliverables" data-reveal><h3>Your deliverables</h3><ul><li v-for="item in service.deliverables" :key="item">{{ item }}</li></ul><p class="caption">Output formats, coverage, editing and delivery dates are agreed before the operation.</p></div></div></section>
+  <section id="capabilities" class="section service-introduction">
+    <div class="wrap">
+      <div class="service-intro-layout" data-reveal>
+        <div>
+          <p class="eyebrow">{{ details[service.slug]!.audience }}</p>
+          <h2>{{ details[service.slug]!.introTitle }}</h2>
+        </div>
+        <div>
+          <p class="lead">{{ details[service.slug]!.summary }}</p>
+          <p>{{ details[service.slug]!.purpose }}</p>
+        </div>
+      </div>
+      <div class="application-heading">
+        <p class="eyebrow">Where this service works</p>
+        <p>Practical applications, shaped around your site.</p>
+      </div>
+      <div class="application-grid">
+        <article
+          v-for="(item, i) in service.applications"
+          :key="item.title"
+          data-reveal
+        >
+          <component
+            :is="
+              service.slug === 'pest-monitoring'
+                ? monitoringIcons[i]
+                : applicationIcons[i]
+            "
+            :size="30"
+            :stroke-width="1.35"
+          />
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.text }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section scope-section">
+    <div class="wrap">
+      <div class="split-heading" data-reveal>
+        <div>
+          <p class="eyebrow">A service with a clear purpose</p>
+          <h2>{{ service.benefit }}</h2>
+        </div>
+        <p>
+          Useful capture starts with considered scope. These are the decisions
+          we work through with your team.
+        </p>
+      </div>
+      <div class="scope-columns">
+        <article
+          v-for="item in details[service.slug]!.scope"
+          :key="item.title"
+          data-reveal
+        >
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.text }}</p>
+        </article>
+      </div>
+      <ul class="service-benefit-strip">
+        <li v-for="benefit in service.benefits" :key="benefit">
+          <Check :size="18" /><span>{{ benefit }}</span>
+        </li>
+      </ul>
+    </div>
+  </section>
 </template>

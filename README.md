@@ -42,19 +42,19 @@ Leave the publish checkbox unchecked to run a manual build-only check. Publishin
 
 ## Editing content
 
-`src/data/company.ts` holds verified corporate navigation and contact links. `src/data/services.ts` holds service copy, applications, benefits and deliverables. Shared components handle the design and interactions. Each page is a separate view under `src/views/`.
+`src/data/company.ts` holds verified corporate navigation and contact links. `src/data/services.ts` holds service summaries, applications and workflow copy. `src/data/serviceDetails.ts` holds expanded scope, handover descriptions, preparation checklists and FAQs. Shared components handle design and interactions. Each page is a separate view under `src/views/`.
 
-`src/assets/styles/main.css` defines the colour, spacing, typography and responsive design system. It uses Manrope headings, Inter body text, midnight navy `#0B1220`, corporate navy `#14243B`, blue `#2563EB`, grey `#F1F5F9`, white and charcoal. The original logo is unchanged. Body text is at least 16px; smaller labels are secondary information. Menu breakpoints accommodate the full corporate navigation.
+`src/assets/styles/main.css` loads Tailwind and `premium.css`, the redesigned visual system. The new design uses a split cinematic hero, oversized Manrope headings, Inter body text, ink navy `#080E17`, steel-blue surfaces, ice-blue accents `#B8CEFF`, white and cool grey. It is an independent design rather than a reproduction of the corporate website layout. The original logo is unchanged. Body text is at least 16px; smaller labels are secondary information. Menu breakpoints accommodate the full corporate navigation.
 
 `vite.config.ts` sets `base: '/aga-drone-services/'`. Shared image URLs use `import.meta.env.BASE_URL`. CSS font paths are rewritten by Vite to the configured base. If the repository name changes, update `base` and the documentation before rebuilding.
 
 ## Accessibility and interactions
 
-Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. Animation respects `prefers-reduced-motion`. Video is a clearly identified static placeholder. Enquiry buttons open the official contact page; they do not pretend to submit data.
+Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. The redesigned home page adds a keyboard-operable service explorer. Service pages include sticky section navigation, detailed handover previews, preparation checklists and native expandable FAQs. Anchor positions account for both the fixed header and section navigation. Animation respects `prefers-reduced-motion`. Video is a clearly identified static placeholder. Enquiry buttons open the official contact page; they do not pretend to submit data.
 
 ## Content status
 
-All five scene images are **AI-generated illustrations**, not AGA operations, client sites or completed projects. See `ASSET-SOURCES.md` for prompts, file paths, replacement guidance and source records. No testimonials, clients, pricing, statistics or completed projects have been invented. Current regulatory approval claims are withheld pending verification. Proposed service scope and deliverables require AGA marketing/operations review before corporate integration.
+All six scene images are **AI-generated illustrations**, not AGA operations, client sites or completed projects. See `ASSET-SOURCES.md` for prompts, file paths, replacement guidance and source records. No testimonials, clients, pricing, statistics or completed projects have been invented. Current regulatory approval claims are withheld pending verification. Proposed service scope and deliverables require AGA marketing/operations review before corporate integration.
 
 Pest monitoring supports qualified pest and facilities professionals. It does not confirm breeding, diagnose infestation, detect all pests or provide treatment or pesticide spraying.
 
