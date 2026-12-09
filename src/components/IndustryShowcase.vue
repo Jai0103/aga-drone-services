@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import AssetImage from "./AssetImage.vue";
-
 const industries = [
   {
     title: "Construction & infrastructure",
@@ -46,48 +45,31 @@ const industries = [
     route: "/aerial-photography",
   },
 ];
-
 const active = ref(0);
-
 function select(index: number, focus = false) {
   active.value = index;
-
-  if (focus) {
-    document.getElementById("industry-" + index)?.focus();
-  }
+  if (focus) document.getElementById("industry-" + index)?.focus();
 }
-
 function keys(event: KeyboardEvent, index: number) {
   let next = index;
-
-  if (event.key === "ArrowDown" || event.key === "ArrowRight") {
+  if (event.key === "ArrowDown" || event.key === "ArrowRight")
     next = (index + 1) % industries.length;
-  } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
+  else if (event.key === "ArrowUp" || event.key === "ArrowLeft")
     next = (index + industries.length - 1) % industries.length;
-  } else if (event.key === "Home") {
-    next = 0;
-  } else if (event.key === "End") {
-    next = industries.length - 1;
-  } else {
-    return;
-  }
-
+  else if (event.key === "Home") next = 0;
+  else if (event.key === "End") next = industries.length - 1;
+  else return;
   event.preventDefault();
   select(next, true);
 }
 </script>
-
 <template>
   <section class="section industry-experience">
     <div class="wrap">
       <div class="chapter-heading">
         <p class="eyebrow">04 / Industry applications</p>
-        <h2>
-          A different view.<br />
-          For your working world.
-        </h2>
+        <h2>A different view.<br />For your working world.</h2>
       </div>
-
       <div class="industry-composition">
         <div
           class="industry-selector"
@@ -106,13 +88,10 @@ function keys(event: KeyboardEvent, index: number) {
             @click="select(i)"
             @keydown="keys($event, i)"
           >
-            <span>{{ industry.title }}</span>
-            <span aria-hidden="true">
-              {{ active === i ? "−" : "+" }}
-            </span>
+            <span>{{ industry.title }}</span
+            ><span aria-hidden="true">{{ active === i ? "−" : "+" }}</span>
           </button>
         </div>
-
         <div
           id="industry-panel"
           class="industry-panel"
@@ -120,33 +99,23 @@ function keys(event: KeyboardEvent, index: number) {
           :aria-labelledby="'industry-' + active"
           tabindex="0"
         >
-          <Transition name="image-crossfade" mode="out-in">
-            <AssetImage
+          <Transition name="image-crossfade" mode="out-in"
+            ><AssetImage
               :key="industries[active]!.image"
               :src="industries[active]!.image"
               :alt="
                 industries[active]!.title + ' — AI-generated illustration'
-              "
-            />
-          </Transition>
-
-          <span class="image-credit">
-            Illustrative imagery · Not a client project
-          </span>
-
+              " /></Transition
+          ><span class="image-credit"
+            >Illustrative imagery · Not a client project</span
+          >
           <div class="industry-caption">
             <h3>{{ industries[active]!.title }}</h3>
             <p>{{ industries[active]!.text }}</p>
-            <p class="industry-uses">
-              {{ industries[active]!.uses }}
-            </p>
-
-            <RouterLink
-              class="text-link"
-              :to="industries[active]!.route"
+            <p class="industry-uses">{{ industries[active]!.uses }}</p>
+            <RouterLink class="text-link" :to="industries[active]!.route"
+              >Explore the relevant service</RouterLink
             >
-              Explore the relevant service
-            </RouterLink>
           </div>
         </div>
       </div>
