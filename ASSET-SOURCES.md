@@ -1,0 +1,37 @@
+# Image asset register
+
+Website Prototype – For Marketing Review. All scene photographs in this prototype are AI-generated illustrations, created with the built-in Imagegen tool and optimised to WebP. They are not actual AGA operations, client sites, completed projects or evidence of defects. The logo is the original corporate file, used unchanged for the requested AGA prototype. Marketing must approve all assets and their intended usage before corporate integration.
+
+| Image filename | GitHub folder location | Website page | Purpose | Recommended resolution | Aspect ratio | AI image-generation prompt | Source or licensing status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| aga-logo.png | public/images/branding/ | All | Original AGA logo in header/footer | Original supplied resolution, 1659 × 367 | Original | Not applicable. Do not generate or redesign. | Downloaded unchanged from https://www.apolloglobalacademy.com/wp-content/uploads/2020/04/AGA_Logo-Transparent.png for this user-requested brand prototype. AGA brand asset; not licensed for unrelated reuse. |
+| favicon.png | public/ | All | Original AGA site icon | Original 150 × 150 | 1:1 | Not applicable. | Original unchanged AGA icon: https://www.apolloglobalacademy.com/wp-content/uploads/2020/04/AGA-Icon-Blue-150x150.png |
+| drone-hero.webp | public/images/home/ | Overview; aerial gallery | Cinematic drone hero | 2400 × 1350 preferred; prototype 1672 × 941 | 16:9 | Photorealistic cinematic enterprise quadcopter with landing gear and gimbal camera hovering on the right third above a Singapore commercial rooftop; distant central business district and Marina Bay; blue hour approaching sunset; navy and steel-blue tones, subtle warm lights; spacious dark sky on the left for white heading overlay; drone-height camera; physically plausible propellers and industrial equipment; no logos, text, watermark or people. Illustrative concept, not an actual operation. | AI-generated for this prototype; no third-party stock licence. Does not establish actual AGA equipment ownership or operations. |
+| architecture.webp | public/images/aerial/ | Overview; aerial | Aerial hero, gallery and static video poster | 2400 × 1350 preferred; prototype 1672 × 941 | 16:9 | Photorealistic aerial editorial photograph of Singapore Marina Bay and modern commercial architecture in early morning; carefully composed building geometry; rich blue water; soft natural sunlight; realistic city detail; premium architectural photography; no text, logos or watermark. Illustrative concept, not a client project. | AI-generated illustration; architecture and geographic details are not documentary evidence. |
+| site.webp | public/images/construction/ | Overview; construction; aerial gallery | Construction hero and earlier comparison stage | 2400 × 1350 preferred; prototype 1672 × 941 | 16:9 | Photorealistic oblique aerial photograph of a Singapore commercial construction site; two yellow tower cranes; mid-rise concrete frame with clearly visible rectangular footprint; neighbouring roads and tropical landscaping; bright overcast morning; realistic site details; premium corporate photography; no text, logos or watermark. Illustrative concept. | AI-generated illustration; fictional development, no client identity or project claim. |
+| stage-later.webp | public/images/construction/ | Construction | Later comparison stage | Match site.webp exactly; prototype 1672 × 941 | 16:9 | Edit site.webp to a later stage. Preserve camera, building footprint, surrounding roads, trees, skyline, light and composition. Change only the main building: same height and form now finished in grey glass and metal façade, finished roof, no scaffolding, no blue netting, no tower cranes; neat forecourt. Photorealistic, no text or logos. Fictional illustrative comparison. | AI-generated edit of the previous illustration; not a measured progress comparison. |
+| rooftop.webp | public/images/pest-monitoring/ | Overview; pest monitoring | Rooftop hero and sample annotation layout | 2400 × 1350 preferred; prototype 1672 × 941 | 16:9 | Photorealistic oblique aerial inspection photograph of a modern Singapore commercial rooftop; pale metal roof, air handling units, visible gutters and drainage channels, subtle small rainwater patch near a drain, surrounding tropical city buildings; crisp natural daylight; no insects, people, text, logos or watermark. Illustrative monitoring concept, not a diagnosis or completed project. | AI-generated illustration. Annotation labels are demonstration review areas, not real findings. |
+
+## Replace images in the GitHub website
+
+1. Open the repository's **Code** page and navigate to the folder in the table.
+2. Choose **Add file → Upload files**.
+3. Upload an approved replacement with the **exact same filename and extension**. File names are case-sensitive after deployment.
+4. Choose **Commit changes**, describe the replacement and confirm the commit to `main`.
+5. The automatic workflow checks the build but does not publish it. Run the manual publish workflow only after approval.
+
+Replacing an illustration with an actual AGA image also requires reviewing its alt text and the visible illustration labels in the relevant Vue components. Keep the labels while any illustration remains. Never upload private client photographs without permission.
+
+If an image is missing or fails to load, AssetImage.vue displays a local text fallback with the intended subject and an awaiting-upload message. The rest of the site remains functional.
+
+The gallery reuses approved page assets. The video showcase deliberately uses a static poster with a visible placeholder message; there is no fake playback control. Four timeline stages intentionally reuse the two construction illustrations and are labelled as samples.
+
+## Fonts
+
+Inter and Manrope are served locally from `public/fonts/`. They were obtained from Fontsource's Google Fonts distribution on jsDelivr, using `https://cdn.jsdelivr.net/fontsource/fonts/inter:vf@latest/latin-wght-normal.woff2` and the corresponding Manrope URL. Their SIL Open Font License files are included alongside the fonts. No runtime third-party font or image requests are required.
+
+## Verified corporate links and claims
+
+Checked against the official AGA site on 9 December 2026: about, drone courses, news, blog, FAQ and contact routes in `src/data/company.ts`. The official homepage and contact page list `enquiry@apolloglobalacademy.com` and `+65 6661 0683`.
+
+The homepage references `/drone-courses/`, but that route failed the request check; the prototype uses the verified `/aga-drone-courses/` route instead. The latter describes AGA's drone training and assessment background. This prototype deliberately omits current UATO/UABTO certification badges and approval claims pending independent verification of current CAAS listings. Training approval does not authorise all commercial flights.

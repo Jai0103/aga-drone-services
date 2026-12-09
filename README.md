@@ -1,7 +1,94 @@
 # Apollo Global Academy — Drone Services
 
-Website Prototype – For Marketing Review
+**Website Prototype – For Marketing Review**
 
-Implementation in progress. Publication requires owner approval. The deployment workflow will be manual.
+Vue 3 Composition API, TypeScript, Vite, Tailwind CSS, Vue Router, Lucide Vue icons and GSAP/ScrollTrigger. Fully static, with local images and fonts; no backend, database, paid API or form submission service.
 
-Vue 3, TypeScript, Vite, Tailwind CSS, Vue Router and GSAP. No backend or confidential data.
+## Review the website
+
+The repository contains four pages and a custom not-found view:
+
+- `#/` — Drone Services Overview
+- `#/aerial-photography` — Aerial Photography & Videography
+- `#/construction-monitoring` — Construction Project Progress Monitoring
+- `#/pest-monitoring` — Drone Pest Control Monitoring
+
+The intended URL after approved publication is **https://Jai0103.github.io/aga-drone-services/**. This URL is not proof that publication has happened. Hash routing keeps direct service links and refreshes compatible with GitHub Pages. An unknown hash route shows the custom not-found view; a server URL outside the repository path is handled by GitHub's own 404 page.
+
+## Build checks and publication
+
+Every commit to `main` and every pull request runs installation, TypeScript checking and a production build. It uploads a Pages artifact but **does not deploy**. There is no automatic publication on push.
+
+After marketing approval, the owner can publish entirely through GitHub:
+
+1. Open **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Open **Actions → Review build and manual Pages deployment**.
+4. Click **Run workflow**, select `main`, and check **Publish this prototype publicly to GitHub Pages**.
+5. Click the green **Run workflow** button.
+6. Open the new run. Both `build` and `deploy` must succeed. A normal push should show `deploy` as skipped.
+7. Find the published URL in the `deploy` job's environment link or **Settings → Pages**.
+
+Leave the publish checkbox unchecked to run a manual build-only check. Publishing from branches other than `main` is blocked by the deployment condition. Workflow permissions are read-only for builds; Pages write and identity-token permissions are granted only to the manual deploy job. No personal access token is needed.
+
+## Browser-only file management
+
+- Create a file: **Code → Add file → Create new file**. Enter the entire path, for example `src/components/Navbar.vue`; GitHub creates the folders. Paste the complete contents, choose **Commit changes** and confirm.
+- Edit: open a file, click the pencil button, make the change and commit it.
+- Delete an incorrect file: open its menu, choose **Delete file**, inspect the target and confirm the commit.
+- Return to the root: click **Code** or the repository name in the file breadcrumb.
+- Images: open the correct `public/images/` folder, choose **Add file → Upload files**, upload the exact filenames from `ASSET-SOURCES.md` and commit. Reusing an exact filename replaces its visual without changing its reference in code.
+- Commits are versioned. Open a file's **History** to inspect earlier contents if a change needs reversing.
+
+## Editing content
+
+`src/data/company.ts` holds verified corporate navigation and contact links. `src/data/services.ts` holds service copy, applications, benefits and deliverables. Shared components handle the design and interactions. Each page is a separate view under `src/views/`.
+
+`src/assets/styles/main.css` defines the colour, spacing, typography and responsive design system. It uses Manrope headings, Inter body text, midnight navy `#0B1220`, corporate navy `#14243B`, blue `#2563EB`, grey `#F1F5F9`, white and charcoal. The original logo is unchanged. Body text is at least 16px; smaller labels are secondary information. Menu breakpoints accommodate the full corporate navigation.
+
+`vite.config.ts` sets `base: '/aga-drone-services/'`. Shared image URLs use `import.meta.env.BASE_URL`. CSS font paths are rewritten by Vite to the configured base. If the repository name changes, update `base` and the documentation before rebuilding.
+
+## Accessibility and interactions
+
+Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. Animation respects `prefers-reduced-motion`. Video is a clearly identified static placeholder. Enquiry buttons open the official contact page; they do not pretend to submit data.
+
+## Content status
+
+All five scene images are **AI-generated illustrations**, not AGA operations, client sites or completed projects. See `ASSET-SOURCES.md` for prompts, file paths, replacement guidance and source records. No testimonials, clients, pricing, statistics or completed projects have been invented. Current regulatory approval claims are withheld pending verification. Proposed service scope and deliverables require AGA marketing/operations review before corporate integration.
+
+Pest monitoring supports qualified pest and facilities professionals. It does not confirm breeding, diagnose infestation, detect all pests or provide treatment or pesticide spraying.
+
+`noindex, nofollow, noarchive` metadata discourages search indexing. **It does not make this public repository or a published website private.** Do not commit confidential material, private client imagery, API keys, passwords or sensitive documents.
+
+## Troubleshooting in GitHub
+
+| Symptom | What to check |
+| --- | --- |
+| Workflow fails | Open **Actions**, select the failed run and expand the first red step. Copy its exact error message. |
+| Missing dependencies / npm ci fails | Keep `package.json` and the genuinely generated `package-lock.json` in sync. Never hand-edit lockfile integrity values. |
+| TypeScript error | The log identifies the file and line. Correct the reported source and commit; builds must pass before publication. |
+| Blank page | Check the build result, `base` in Vite config and whether the site is being opened under `/aga-drone-services/`. Browser console errors can help. |
+| Broken image | Check exact case and extension, the registered folder, and whether the file was committed. Use the `asset()` helper instead of hard-coded root image URLs. |
+| Broken service link or refresh | Use hash routes such as `#/construction-monitoring`; do not substitute server paths. |
+| Not-found view | Check the hash route spelling. An unknown route intentionally displays the custom view. |
+| Deploy skipped | Expected for pushes, pull requests and manual runs with the publish checkbox unchecked. |
+| Pages deploy fails | Verify **Settings → Pages → GitHub Actions**, the `main` branch, repository Actions policy and Pages availability for the account. |
+| Old content | Confirm the intended commit was deployed successfully, then refresh the browser. |
+
+If a problem occurs, provide the exact error or a screenshot of the failed step. No local development software is required for these corrections.
+
+## Optional developer commands
+
+For a developer environment only: Node.js 24, `npm ci`, `npm run dev`, `npm run build`, `npm run preview`. The repository owner does not need to run these locally. The lockfile pins the tested dependency tree. TypeScript 6.0.3 is selected because the installed Vue language tooling requires TypeScript below 7; Lucide uses the maintained `@lucide/vue` package.
+
+## Marketing review checklist
+
+- Approve proposed service scope, deliverables and enquiry wording.
+- Replace illustrations with approved photographs where available and update illustration labels accurately.
+- Provide approved video footage before enabling a real video player.
+- Independently verify current CAAS approval details before adding certification claims.
+- Review corporate links and official contact details.
+- Review layout, keyboard navigation and mobile presentation.
+- Approve public publication separately from source-code creation.
+
+See `QA-REPORT.md` for checks actually performed and remaining limitations.
