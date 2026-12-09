@@ -1,23 +1,24 @@
 <script setup lang="ts">
-import { ref, onMounted, onBeforeUnmount, watch, nextTick } from "vue";
+import { ref, watch, onMounted, onBeforeUnmount, nextTick } from "vue";
 import { useRoute } from "vue-router";
 import { Menu, X, ChevronDown } from "@lucide/vue";
 import { company, corporateLinks, asset } from "../data/company";
 import { services } from "../data/services";
+import AssetImage from "./AssetImage.vue";
 const route = useRoute();
 const mobile = ref(false),
   dropdown = ref(false),
   scrolled = ref(false);
 const menuButton = ref<HTMLButtonElement>(),
   serviceButton = ref<HTMLButtonElement>();
-function scroll() {
-  scrolled.value = window.scrollY > 30;
-}
 function close() {
   mobile.value = false;
   dropdown.value = false;
 }
-function dropdownBlur(event: FocusEvent) {
+function scroll() {
+  scrolled.value = window.scrollY > 20;
+}
+function blur(event: FocusEvent) {
   if (
     !(event.currentTarget as HTMLElement).contains(
       event.relatedTarget as Node | null,
@@ -35,9 +36,7 @@ function escape(event: KeyboardEvent) {
   }
 }
 watch(() => route.fullPath, close);
-watch(mobile, (value) => {
-  document.body.classList.toggle("menu-open", value);
-});
+watch(mobile, (value) => document.body.classList.toggle("menu-open", value));
 onMounted(() => {
   scroll();
   window.addEventListener("scroll", scroll, { passive: true });
@@ -54,13 +53,13 @@ onBeforeUnmount(() => {
     >Skip to content</RouterLink
   >
   <header
-    class="site-header"
-    :class="{ solid: scrolled || mobile || route.name === 'not-found' }"
+    class="site-header atelier-header"
+    :class="{ solid: scrolled, 'menu-expanded': mobile || dropdown }"
   >
     <div class="nav-inner wrap">
       <RouterLink
-        to="/"
         class="brand"
+        to="/"
         aria-label="Apollo Global Academy drone services home"
         @click="close"
         ><img
@@ -69,6 +68,7 @@ onBeforeUnmount(() => {
           width="210"
           height="47"
       /></RouterLink>
+      <span class="brand-division">DRONE SERVICES<br />SINGAPORE</span>
       <button
         ref="menuButton"
         class="menu-toggle"
@@ -77,7 +77,7 @@ onBeforeUnmount(() => {
         :aria-label="mobile ? 'Close navigation' : 'Open navigation'"
         @click="mobile = !mobile"
       >
-        <X v-if="mobile" :size="24" /><Menu v-else :size="24" />
+        <X v-if="mobile" :size="25" /><Menu v-else :size="25" />
       </button>
       <nav
         id="primary-nav"
@@ -91,7 +91,7 @@ onBeforeUnmount(() => {
           :href="link.href"
           >{{ link.label }}</a
         >
-        <div class="nav-dropdown" @focusout="dropdownBlur">
+        <div class="nav-dropdown" @focusout="blur">
           <button
             ref="serviceButton"
             class="dropdown-toggle"
@@ -99,17 +99,37 @@ onBeforeUnmount(() => {
             aria-controls="services-nav"
             @click="dropdown = !dropdown"
           >
-            Drone Services
-            <ChevronDown :size="15" :class="{ rotated: dropdown }" />
+            Drone Services<ChevronDown
+              :size="14"
+              :class="{ rotated: dropdown }"
+            />
           </button>
-          <div v-if="dropdown" id="services-nav" class="dropdown-panel">
-            <RouterLink to="/">Drone Services Overview</RouterLink
-            ><RouterLink
-              v-for="service in services"
-              :key="service.slug"
-              :to="'/' + service.slug"
-              >{{ service.title }}</RouterLink
-            >
+          <div v-if="dropdown" id="services-nav" class="mega-menu">
+            <div class="wrap mega-layout">
+              <div class="mega-intro">
+                <p class="eyebrow">Discover a different perspective</p>
+                <h2>Three ways<br />to see more.</h2>
+                <RouterLink to="/" class="text-link"
+                  >All drone services</RouterLink
+                >
+              </div>
+              <RouterLink
+                v-for="(service, i) in services"
+                :key="service.slug"
+                class="mega-service"
+                :to="'/' + service.slug"
+                ><AssetImage :src="service.image" :alt="service.alt" /><span
+                  class="mega-index"
+                  >0{{ i + 1 }} / {{ service.shortTitle }}</span
+                >
+                <h3>{{ service.title }}</h3>
+                <p>{{ service.benefit }}</p></RouterLink
+              >
+            </div>
+            <div class="wrap mega-foot">
+              <span>Illustrative imagery · Not AGA operations</span
+              ><a :href="company.contact">Discuss your requirements</a>
+            </div>
           </div>
         </div>
         <a
@@ -118,14 +138,14 @@ onBeforeUnmount(() => {
           :href="link.href"
           >{{ link.label }}</a
         >
-        <a class="nav-contact" :href="company.contact">Contact Us</a>
+        <a class="nav-contact" :href="company.contact">Make an enquiry</a>
       </nav>
     </div>
   </header>
   <button
     v-if="dropdown && !mobile"
-    tabindex="-1"
     class="dropdown-dismiss"
+    tabindex="-1"
     aria-label="Close service navigation"
     @click="dropdown = false"
   ></button>

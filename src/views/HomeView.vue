@@ -1,230 +1,176 @@
 <script setup lang="ts">
-import {
-  Camera,
-  Building2,
-  ScanEye,
-  ShieldCheck,
-  FolderOpen,
-  SlidersHorizontal,
-  MapPin,
-  Focus,
-  Check,
-} from "@lucide/vue";
 import HeroSection from "../components/HeroSection.vue";
 import AssetImage from "../components/AssetImage.vue";
 import ServiceExplorer from "../components/ServiceExplorer.vue";
+import IndustryShowcase from "../components/IndustryShowcase.vue";
 import FAQSection from "../components/FAQSection.vue";
 import ContactCTA from "../components/ContactCTA.vue";
 import ApproachSection from "../components/ApproachSection.vue";
 import { overviewFaqs } from "../data/serviceDetails";
+import { company } from "../data/company";
 import { useScrollReveal } from "../composables/useScrollReveal";
 useScrollReveal();
-const sectors = [
-  {
-    icon: Building2,
-    title: "Construction & infrastructure",
-    text: "Periodic site overviews, milestone records and visual updates for project stakeholders.",
-    route: "/construction-monitoring",
-  },
-  {
-    icon: Camera,
-    title: "Property & development",
-    text: "Architectural context, development showcases and aerial content for property communications.",
-    route: "/aerial-photography",
-  },
-  {
-    icon: ScanEye,
-    title: "Facilities & pest management",
-    text: "External roof and drainage views to help professional teams prioritise follow-up inspections.",
-    route: "/pest-monitoring",
-  },
-  {
-    icon: Focus,
-    title: "Corporate communications",
-    text: "A consistent aerial media library for presentations, corporate stories and promotional content.",
-    route: "/aerial-photography",
-  },
-];
-const principles = [
-  {
-    icon: ShieldCheck,
-    title: "Plan before flight",
-    text: "Site suitability, access, operational risks and applicable permissions shape the capture plan.",
-  },
-  {
-    icon: SlidersHorizontal,
-    title: "Scope around your needs",
-    text: "Agree the viewpoints, visit frequency, editing requirements and intended use before capture.",
-  },
-  {
-    icon: FolderOpen,
-    title: "Deliver with clarity",
-    text: "Organised visual files, agreed formats and clearly stated limitations make the handover more useful.",
-  },
-];
 </script>
 <template>
   <HeroSection
     home
-    title="See more.&#10;Move forward."
-    description="Aerial imagery, construction progress and visual monitoring. Drone services that turn a wider perspective into something your business can use."
+    title="Perspective.&#10;With purpose."
+    description="Professional aerial imagery, construction documentation and visual monitoring. A wider view, shaped around the way your business works."
     image="images/home/drone-hero.webp"
-    alt="AI-generated enterprise drone above a Singapore rooftop"
-    label="Apollo Global Academy · Drone solutions"
+    alt="AI-generated enterprise drone above Singapore’s built environment"
+    label="Apollo Global Academy / Drone services / Singapore"
   />
-  <section class="section perspective-section">
-    <div class="wrap perspective-layout">
-      <div class="perspective-heading" data-reveal>
-        <p class="eyebrow">The advantage of perspective</p>
-        <h2>Above the site.<br /><span>Closer to what matters.</span></h2>
-      </div>
-      <div class="perspective-copy" data-reveal>
-        <p class="lead">A better view should lead to a better understanding.</p>
-        <p>
-          Aerial imagery reveals how a property sits in its surroundings. Repeat
-          capture shows how a construction site is changing. External visual
-          monitoring helps teams identify where a closer look may be needed.
-        </p>
-        <p>
-          Our starting point is your business requirement. We define what needs
-          to be seen, plan how to capture it responsibly and agree how the
-          outputs will support your team.
-        </p>
-      </div>
-    </div>
-    <div class="wrap perspective-strip">
-      <span><Check :size="17" />A clear capture brief</span
-      ><span><Check :size="17" />A considered operation</span
-      ><span><Check :size="17" />An organised handover</span>
-    </div>
-  </section>
-  <section id="services" class="section capability-section">
+  <section class="section brand-editorial">
     <div class="wrap">
-      <div class="split-heading" data-reveal>
-        <div>
-          <p class="eyebrow">Explore our capabilities</p>
-          <h2>Choose your<br /><span>perspective.</span></h2>
+      <p class="eyebrow">01 / Precision. Perspective. Professionalism.</p>
+      <h2 data-reveal>
+        Above the everyday.<br /><span>Closer to what matters.</span>
+      </h2>
+      <div class="brand-editorial-layout">
+        <div class="brand-statement">
+          <p class="lead">
+            A better view should lead<br />to a better understanding.
+          </p>
+          <p>
+            Aerial imagery reveals how a property sits in its surroundings.
+            Repeat capture shows how a construction site is changing. External
+            visual monitoring helps teams identify where a closer look may be
+            needed.
+          </p>
+          <p>
+            Our starting point is your business requirement. We define what
+            needs to be seen, plan how to capture it responsibly and agree how
+            the outputs will support your team.
+          </p>
+          <div class="brand-principles">
+            <span>A clear capture brief</span><span>A considered operation</span
+            ><span>An organised handover</span>
+          </div>
         </div>
-        <p>
-          Three focused applications. One considered approach to getting the
-          view your business needs.
-        </p>
+        <figure class="brand-portrait">
+          <AssetImage
+            src="images/home/operator.webp"
+            alt="AI-generated illustration of professional drone preparation"
+          />
+          <figcaption>
+            Preparation before perspective.<br /><span
+              >AI-generated illustration · Not an AGA operation</span
+            >
+          </figcaption>
+        </figure>
       </div>
-      <ServiceExplorer />
     </div>
   </section>
-  <section class="outcome-feature">
-    <AssetImage
-      src="images/aerial/architecture.webp"
-      alt="AI-generated aerial illustration of Singapore’s waterfront architecture"
-    />
-    <div class="outcome-feature-shade"></div>
-    <div class="wrap outcome-feature-content">
-      <p class="eyebrow">A view with a job to do</p>
-      <h2>Make the complex<br />easier to communicate.</h2>
+  <section id="services" class="section signature-section">
+    <div class="wrap chapter-heading">
+      <p class="eyebrow">02 / Our signature services</p>
+      <h2>Three disciplines.<br />One considered perspective.</h2>
       <p>
-        From the boardroom to the site office, the right visual record gives
-        people a shared point of reference.
-      </p>
-      <div class="outcome-points">
-        <div>
-          <span>For your audience</span>
-          <h3>See the whole setting.</h3>
-          <p>
-            Show scale, location and the relationship between buildings, spaces
-            and surroundings.
-          </p>
-        </div>
-        <div>
-          <span>For your project team</span>
-          <h3>Track visible change.</h3>
-          <p>
-            Use agreed viewpoints and organised records to explain development
-            over time.
-          </p>
-        </div>
-        <div>
-          <span>For your specialists</span>
-          <h3>Focus the follow-up.</h3>
-          <p>
-            Give facilities and pest professionals an aerial view of selected
-            external areas.
-          </p>
-        </div>
-      </div>
-      <p class="image-disclosure">
-        AI-generated illustration · Not a client project
+        Purposeful aerial solutions for the people who need to understand,
+        communicate and act.
       </p>
     </div>
+    <ServiceExplorer />
   </section>
-  <section class="section sectors-section">
+  <section class="section business-editorial">
     <div class="wrap">
-      <div class="section-heading" data-reveal>
-        <p class="eyebrow">Designed around your working world</p>
-        <h2>Different sites.<br />Specific priorities.</h2>
-        <p>
-          We help define the capture around the people who will use the output
-          and the questions they need to answer.
-        </p>
+      <p class="eyebrow">03 / Business value</p>
+      <h2 data-reveal>Make the bigger picture<br />part of the decision.</h2>
+      <div class="business-layout">
+        <AssetImage
+          src="images/aerial/architecture.webp"
+          alt="AI-generated Singapore architectural panorama"
+        />
+        <dl>
+          <div>
+            <dt>Communicate scale.</dt>
+            <dd>
+              Show the setting, the architecture and the relationship between
+              buildings, spaces and surroundings. Give your audience the
+              complete picture.
+            </dd>
+          </div>
+          <div>
+            <dt>Follow visible change.</dt>
+            <dd>
+              Use agreed viewpoints and organised visual records to explain
+              development over time and give stakeholders a shared point of
+              reference.
+            </dd>
+          </div>
+          <div>
+            <dt>Prioritise the follow-up.</dt>
+            <dd>
+              Help facilities and pest professionals review selected external
+              areas before deciding where a closer inspection is needed.
+            </dd>
+          </div>
+        </dl>
       </div>
-      <div class="sector-grid">
-        <RouterLink
-          v-for="sector in sectors"
-          :key="sector.title"
-          :to="sector.route"
-          class="sector-item"
-          data-reveal
-          ><component :is="sector.icon" :size="30" :stroke-width="1.3" />
-          <h3>{{ sector.title }}</h3>
-          <p>{{ sector.text }}</p>
-          <span class="text-link"
-            >Explore relevant capabilities</span
-          ></RouterLink
-        >
-      </div>
+      <p class="caption">
+        Illustrative imagery · Not a client project. Visual records support
+        professional interpretation and do not replace specialist assessments.
+      </p>
     </div>
   </section>
-  <section class="section expertise-section">
-    <div class="wrap expertise-layout">
-      <div class="expertise-image">
-        <AssetImage
-          src="images/home/operator.webp"
-          alt="AI-generated illustration of a professional operator preparing a rooftop drone operation"
-        />
-        <div class="image-stamp">
-          <MapPin :size="17" /><span>PLANNED AROUND YOUR SITE</span>
-        </div>
-        <span class="image-disclosure"
-          >AI-generated illustration · Not an AGA operation</span
-        >
-      </div>
-      <div class="expertise-copy" data-reveal>
-        <p class="eyebrow">The thinking behind the flight</p>
-        <h2>Professional starts<br />with preparation.</h2>
+  <IndustryShowcase />
+  <section class="section practice-editorial">
+    <div class="wrap">
+      <p class="eyebrow">05 / The thinking behind the flight</p>
+      <div class="practice-title">
+        <h2 data-reveal>Professional begins<br />before take-off.</h2>
         <p>
           Apollo Global Academy’s drone training and assessment background
           informs a practical approach to planning and visual documentation. The
-          proposed service scope starts with the site, the task and the outputs
-          you need.
+          proposed scope starts with the site, the task and the outputs you
+          need.
         </p>
-        <div class="principle-list">
-          <article v-for="item in principles" :key="item.title">
-            <component :is="item.icon" :size="24" :stroke-width="1.5" />
-            <div>
-              <h3>{{ item.title }}</h3>
-              <p>{{ item.text }}</p>
-            </div>
+      </div>
+      <div class="practice-record">
+        <AssetImage
+          src="images/home/operator.webp"
+          alt="AI-generated illustration of an operator preparing a drone operation"
+        />
+        <div>
+          <article>
+            <h3>Plan before flight.</h3>
+            <p>
+              Site suitability, access, operational risks and applicable
+              permissions shape the capture plan. Personnel and equipment must
+              be appropriate for the agreed operation.
+            </p>
           </article>
+          <article>
+            <h3>Scope around your needs.</h3>
+            <p>
+              Agree the viewpoints, visit frequency, editing requirements and
+              intended use before capture.
+            </p>
+          </article>
+          <article>
+            <h3>Deliver with clarity.</h3>
+            <p>
+              Organised visual files, agreed formats and clearly stated
+              limitations make the handover more useful.
+            </p>
+          </article>
+          <a class="text-link" :href="company.contact"
+            >Discuss your requirements</a
+          >
+          <p class="caption">
+            AI-generated illustration · Not an AGA operation or evidence of
+            equipment ownership.
+          </p>
         </div>
       </div>
     </div>
   </section>
   <ApproachSection />
-  <section class="section brief-invitation">
+  <section class="section enquiry-editorial">
     <div class="wrap">
       <p class="eyebrow">Before the first flight</p>
-      <div class="brief-invitation-grid">
-        <h2>Bring the objective.<br />We’ll help frame the brief.</h2>
+      <div class="enquiry-editorial-grid">
+        <h2>Bring the objective.<br />We’ll frame the brief.</h2>
         <div>
           <p>
             Share your site location, intended use, preferred timing and the
@@ -236,10 +182,8 @@ const principles = [
             <li>Stills, footage or selected visual records</li>
             <li>Editing, annotations and file organisation</li>
           </ul>
-          <a
-            class="text-link"
-            href="https://www.apolloglobalacademy.com/aga-contact-us/"
-            >Discuss your requirements</a
+          <a class="text-link" :href="company.contact"
+            >Start with your requirements</a
           >
         </div>
       </div>

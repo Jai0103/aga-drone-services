@@ -1,0 +1,56 @@
+:root {
+  --aga-obsidian: #080b10;
+  --aga-midnight: #0b1424;
+  --aga-graphite: #252a31;
+  --aga-silver: #a9b4c2;
+  --aga-paper: #f5f5f2;
+  --aga-white: #ffffff;
+  --aga-accent: #d93626;
+  --aga-text: #252a31;
+  --aga-muted: #626b76;
+  --aga-rule: #d8dcdf;
+  --aga-rule-dark: #ffffff35;
+
+  --aga-font-heading: Manrope, Arial, sans-serif;
+  --aga-font-body: Inter, Arial, sans-serif;
+  --aga-font-label: "Courier New", monospace;
+
+  --aga-heading-hero: clamp(3.5rem, 7.4vw, 7.5rem);
+  --aga-heading-display: clamp(2.7rem, 5.2vw, 5.5rem);
+  --aga-heading-section: clamp(2.1rem, 3.6vw, 3.8rem);
+  --aga-body-size: 1rem;
+  --aga-body-large: clamp(1.05rem, 1.4vw, 1.2rem);
+  --aga-label-size: 0.75rem;
+
+  --aga-content-width: 1440px;
+  --aga-page-gutter: clamp(1.25rem, 4.2vw, 5rem);
+  --aga-section-space: clamp(4.5rem, 8vw, 8.5rem);
+  --aga-header-height: 100px;
+  --aga-section-nav-height: 64px;
+
+  --aga-transition-fast: 180ms;
+  --aga-transition-medium: 400ms;
+  --aga-transition-image: 800ms;
+  --aga-ease: cubic-bezier(0.22, 0.65, 0.3, 1);
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --aga-header-height: 82px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --aga-header-height: 76px;
+    --aga-section-nav-height: 58px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --aga-transition-fast: 0ms;
+    --aga-transition-medium: 0ms;
+    --aga-transition-image: 0ms;
+  }
+}

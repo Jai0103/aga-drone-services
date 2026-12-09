@@ -3,25 +3,28 @@ import { company, asset, corporateLinks } from "../data/company";
 import { services } from "../data/services";
 </script>
 <template>
-  <footer class="site-footer">
+  <footer class="site-footer atelier-footer">
+    <div class="wrap footer-signature">
+      <a :href="company.website" class="footer-logo-panel"
+        ><img
+          :src="asset('images/branding/aga-logo.png')"
+          alt="Apollo Global Academy"
+          width="230"
+          height="51"
+      /></a>
+      <p>Precision.<br />Perspective. Professionalism.</p>
+      <span>COMMERCIAL DRONE SERVICES<br />SINGAPORE</span>
+    </div>
     <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <a :href="company.website" class="footer-logo-panel"
-          ><img
-            :src="asset('images/branding/aga-logo.png')"
-            alt="Apollo Global Academy"
-            width="230"
-            height="51"
-        /></a>
-        <p>New perspectives.<br />Practical possibilities.</p>
-        <span>Commercial drone solutions · Singapore</span>
-      </div>
       <div>
-        <h3>Explore capabilities</h3>
-        <RouterLink to="/">Drone services overview</RouterLink
-        ><RouterLink v-for="s in services" :key="s.slug" :to="'/' + s.slug">{{
-          s.shortTitle
-        }}</RouterLink>
+        <h3>Drone services</h3>
+        <RouterLink to="/">Overview</RouterLink
+        ><RouterLink
+          v-for="service in services"
+          :key="service.slug"
+          :to="'/' + service.slug"
+          >{{ service.title }}</RouterLink
+        >
       </div>
       <div>
         <h3>Apollo Global Academy</h3>
@@ -30,18 +33,28 @@ import { services } from "../data/services";
         }}</a>
       </div>
       <div>
-        <h3>Start a conversation</h3>
+        <h3>Let’s talk</h3>
         <a :href="company.contact">Contact our team</a
         ><a :href="'mailto:' + company.email">{{ company.email }}</a
         ><a :href="company.phoneHref">{{ company.phone }}</a>
+      </div>
+      <div class="footer-editorial-note">
+        <h3>A considered perspective</h3>
+        <p>
+          Planned around your requirements.<br />Captured for a purpose.<br />Delivered
+          for your team.
+        </p>
         <p class="footer-disclosure">
-          Scene imagery is illustrative. No client projects are represented.
+          Scene imagery is illustrative. No completed client projects are
+          represented.
         </p>
       </div>
     </div>
-    <div class="wrap footer-bottom">
-      <span>© {{ new Date().getFullYear() }} Apollo Global Academy</span
-      ><span>Website Prototype – For Marketing Review</span>
+    <div class="footer-colophon">
+      <div class="wrap">
+        <span>© {{ new Date().getFullYear() }} Apollo Global Academy</span
+        ><span>Website Prototype – For Marketing Review</span>
+      </div>
     </div>
   </footer>
 </template>
