@@ -279,7 +279,7 @@ export const overviewFaqs: FAQ[] = [
   {
     question: "Are the photographs on this website actual AGA projects?",
     answer:
-      "The website uses credited representative photographs, labelled AI-generated illustrations and approved historical thermal inspection references. Historical references demonstrate monitoring applications; they are not presented as AGA projects or current findings.",
+      "The construction page includes supplied project and field photographs. Other imagery includes credited representative photographs, labelled AI-generated illustrations and approved historical thermal inspection references. The planning video is an AI-generated illustration. Historical references demonstrate monitoring applications; they are not presented as AGA projects or current findings.",
   },
   {
     question: "How are scope, turnaround and pricing confirmed?",

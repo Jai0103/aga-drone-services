@@ -10,10 +10,16 @@ const responsiveStock = () =>
   /images\/aerial\/(urban-landscape|infrastructure|residential-architecture)\.webp$/.test(
     props.src,
   );
+const projectPhoto = () =>
+  /images\/construction\/project\/(progress-[0-9-]+|aga-field-operation|drone-launch-area)\.webp$/.test(
+    props.src,
+  );
 const sourceSet = () =>
-  responsiveStock()
-    ? `${asset(props.src.replace(".webp", "-480.webp"))} 480w, ${asset(props.src.replace(".webp", "-960.webp"))} 960w, ${asset(props.src)} ${props.src.includes("residential") ? 1349 : 1800}w`
-    : undefined;
+  projectPhoto()
+    ? `${asset(props.src.replace(".webp", "-480.webp"))} 480w, ${asset(props.src.replace(".webp", "-960.webp"))} 960w, ${asset(props.src)} ${props.src.includes("aga-field") ? 1800 : props.src.includes("launch-area") ? 1448 : 1920}w`
+    : responsiveStock()
+      ? `${asset(props.src.replace(".webp", "-480.webp"))} 480w, ${asset(props.src.replace(".webp", "-960.webp"))} 960w, ${asset(props.src)} ${props.src.includes("residential") ? 1349 : 1800}w`
+      : undefined;
 watch(
   () => props.src,
   () => {
@@ -29,7 +35,7 @@ watch(
       :alt="alt"
       :srcset="sourceSet()"
       :sizes="
-        responsiveStock()
+        responsiveStock() || projectPhoto()
           ? '(max-width: 767px) calc(100vw - 40px), (max-width: 1100px) 45vw, 50vw'
           : undefined
       "

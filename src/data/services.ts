@@ -69,8 +69,8 @@ export const services: Service[] = [
     headline: "Every Stage. Every Milestone.\nClearly Documented.",
     description:
       "Maintain a consistent aerial record of your construction project through scheduled drone photography, progress comparison imagery and professional visual documentation.",
-    image: "images/construction/site.webp",
-    alt: "Illustrative aerial construction progress overview",
+    image: "images/construction/project/progress-2026-11.webp",
+    alt: "Supplied aerial project photograph showing the main building exterior in November 2026",
     intro:
       "Scheduled aerial capture creates a visual record that supports project reporting, stakeholder communication and organised construction records.",
     benefit: "A consistent record from early works to handover.",

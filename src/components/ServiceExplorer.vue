@@ -60,7 +60,9 @@ function keys(event: KeyboardEvent, index: number) {
           >{{
             active === 2
               ? "Historical inspection reference · Not an AGA project"
-              : "Illustrative scene"
+              : active === 1
+                ? "Supplied project photography"
+                : "Illustrative scene"
           }}
           / {{ details[services[active]!.slug]!.tags.join(" · ") }}</span
         >

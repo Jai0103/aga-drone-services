@@ -127,7 +127,9 @@ onBeforeUnmount(() => {
               >
             </div>
             <div class="wrap mega-foot">
-              <span>Representative / historical imagery · Not AGA projects</span
+              <span
+                >Project photography / Illustrations / Historical
+                references</span
               ><a :href="company.contact">Discuss your requirements</a>
             </div>
           </div>

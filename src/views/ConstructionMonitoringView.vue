@@ -2,6 +2,7 @@
 import AssetImage from "../components/AssetImage.vue";
 import ServiceContent from "../components/ServiceContent.vue";
 import ComparisonSlider from "../components/ComparisonSlider.vue";
+import ConstructionOperations from "../components/ConstructionOperations.vue";
 import ConstructionDelivery from "../components/ConstructionDelivery.vue";
 import ProgressTimeline from "../components/ProgressTimeline.vue";
 import ServicePlanning from "../components/ServicePlanning.vue";
@@ -29,7 +30,7 @@ useScrollReveal();
             <RouterLink
               class="text-link"
               :to="{ path: $route.path, hash: '#comparison' }"
-              >Compare illustrative stages</RouterLink
+              >Compare project visits</RouterLink
             >
           </div>
         </div>
@@ -46,7 +47,8 @@ useScrollReveal();
       <figure class="journal-panorama">
         <AssetImage :src="service.image" :alt="service.alt" eager />
         <figcaption>
-          Illustrative construction stage / Not an actual AGA project
+          Supplied project photography / November 2026 / Exterior progress
+          record
         </figcaption>
       </figure>
     </header>
@@ -59,9 +61,10 @@ useScrollReveal();
             <h2>Change you can<br />put side by side.</h2>
           </div>
           <p>
-            Compare two illustrative stages using the slider. A repeatable
-            viewpoint gives stakeholders a useful reference for visible change,
-            while the project team provides the technical interpretation.
+            Select two visits to compare the same development over time. The
+            supplied photographs record visible changes in the structure, roof,
+            building envelope and surrounding work areas. The project team
+            provides the technical interpretation.
           </p>
         </div>
         <ComparisonSlider />
@@ -73,15 +76,16 @@ useScrollReveal();
         <div class="chapter-heading">
           <h2>Every stage.<br />Part of the same story.</h2>
           <p>
-            Select a sample milestone to explore how visual documentation can
-            support a project from early works to handover. This is an
-            illustrative workflow, not an actual project timeline.
+            Explore four supplied visits from November 2025 to November 2026.
+            Each photograph records the development as it appeared during that
+            visit. Select a date, then enlarge the photograph to inspect the
+            visual record.
           </p>
         </div>
         <ProgressTimeline />
       </div>
     </section>
-    <ConstructionDelivery /><ServiceContent
+    <ConstructionOperations /><ConstructionDelivery /><ServiceContent
       :service="service"
       variant="construction"
     /><ServicePlanning :service="service" /><ApproachSection /><FAQSection

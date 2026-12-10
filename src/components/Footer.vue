@@ -45,9 +45,9 @@ import { services } from "../data/services";
           for your team.
         </p>
         <p class="footer-disclosure">
-          Representative photography, labelled illustrations and approved
-          historical inspection references are used. Historical images are not
-          AGA projects.
+          Supplied project photographs, representative photography, labelled
+          illustrations and approved historical inspection references are used.
+          Historical images are not AGA projects.
         </p>
       </div>
     </div>
