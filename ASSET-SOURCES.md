@@ -95,3 +95,7 @@ Photo processing: orientation respected, original 4:3 ratio retained, WebP quali
 `public/videos/construction-planning-illustration.mp4` derives from `person-tapping-tablet-orbit.mp4`: source 1440×1440, 6.04 seconds, silent H.264; web version 960×960, H.264, faststart, approximately 1.45 MB. Source AIGC metadata and visible watermark identify generated content. The on-page caption explicitly discloses this. It is separate from the real photographs and is not evidence of actual operations or software capability.
 
 The previous future-photo specification is superseded for the current four-visit timeline. Additional stages should only be added when actual approved images document those stages.
+
+## Draggable milestone comparison
+
+Restored the draggable image reveal at the owner’s request. Date selectors choose the two supplied photographs; pointer capture supports dragging across the image and a native range input retains keyboard controls. Viewpoint differences remain disclosed. Images are not warped or presented as measured, survey-aligned records. This supersedes the side-by-side-only description above.

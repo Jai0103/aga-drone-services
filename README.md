@@ -102,3 +102,7 @@ Four revised pages include an expanded aerial gallery, four dated construction p
 The construction page now uses six owner-supplied photographs: four dated progress views and two field-operation views. A four-visit timeline replaces the six schematic stages. A pair of date selectors replaces the fictional comparison slider because the real viewpoints vary. A native enlargement dialog supports Escape, arrow navigation and focus restoration. New construction photography is also used in the service navigation and homepage construction panels. Images retain their original aspect ratio, with responsive 480/960/full-size WebP versions and stripped metadata.
 
 The six-second supplied planning clip is AI-generated (source metadata and visible watermark), labelled accordingly, and encoded as a 1.45 MB MP4. It loads on demand and does not autoplay. It is not presented as actual project footage.
+
+## Draggable milestone comparison
+
+Restored the draggable image reveal at the owner’s request. Date selectors choose the two supplied photographs; pointer capture supports dragging across the image and a native range input retains keyboard controls. Viewpoint differences remain disclosed. Images are not warped or presented as measured, survey-aligned records. This supersedes the side-by-side-only description above.

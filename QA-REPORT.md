@@ -25,3 +25,8 @@ This is a local Chromium-family browser review, not a cross-browser, screen-read
 Supersedes the six-diagram and fictional-slider descriptions above. Current construction content uses four real supplied progress photographs and two field photographs, with a clearly labelled AI-generated planning clip. Reviewed original images and video frames/metadata. Month-level date labels accommodate the conflicting 2025 filename/modification dates. Viewpoints are not aligned, so comparison is side by side.
 
 Production Vue/TypeScript + Vite build passed. Construction page checked at 1920, 1440, 1280, 1024, 768, 390 and 320px with zero horizontal overflow. Desktop comparison and fieldwork views and full mobile page visually reviewed. Both date selectors, timeline mouse and arrow-key controls, modal next/previous, Escape and opener focus restoration checked. Video started from native keyboard controls with duration 6.041667 seconds and readyState 4; no playback error. No console errors/warnings or broken loaded images observed. A small-screen modal footer refinement follows this review and is spot-checked before release. No cross-browser or field validation is claimed.
+
+## Draggable milestone comparison restored
+
+Production typecheck and Vite build passed. Actual pointer drag moved the reveal from 100% to 24%; keyboard Home and End reached 0% and 100%. Date selectors updated the two real photographs and accessible value labels. Mobile 390px visual review passed without horizontal overflow; no console errors or warnings observed. Touch handling is implemented with pointer capture and vertical panning, but was not tested on a physical touchscreen. Supersedes the earlier side-by-side-only description.
+

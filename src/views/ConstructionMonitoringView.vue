@@ -61,7 +61,7 @@ useScrollReveal();
             <h2>Change you can<br />put side by side.</h2>
           </div>
           <p>
-            Select two visits to compare the same development over time. The
+            Select two visits, then drag across the photograph to reveal the development at each milestone. The
             supplied photographs record visible changes in the structure, roof,
             building envelope and surrounding work areas. The project team
             provides the technical interpretation.
