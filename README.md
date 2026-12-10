@@ -50,7 +50,7 @@ Leave the publish checkbox unchecked to run a manual build-only check. Publishin
 
 ## Accessibility and interactions
 
-Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. The redesigned home page adds a keyboard-operable service explorer. Service pages include sticky section navigation, detailed handover previews, preparation checklists and native expandable FAQs. Anchor positions account for both the fixed header and section navigation. Animation respects `prefers-reduced-motion`. No video player is shown until approved footage is available. Enquiry buttons open the official contact page; they do not pretend to submit data.
+Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. The redesigned home page adds a keyboard-operable service explorer. Service pages include sticky section navigation, detailed handover previews, preparation checklists and native expandable FAQs. Anchor positions account for both the fixed header and section navigation. Animation respects `prefers-reduced-motion`. A supplied AI-generated planning clip is presented with native controls, no autoplay, and an explicit illustration label. Enquiry buttons open the official contact page; they do not pretend to submit data.
 
 ## Content status
 
@@ -95,4 +95,10 @@ See `QA-REPORT.md` for checks actually performed and remaining limitations.
 
 ## Thermal enhancement — December 2026
 
-Four revised pages include an expanded aerial gallery, six distinct construction stage diagrams, recurring capture options, a thermal reference gallery with filtering and enlargement, genuine thermal/visible-light pairs and an illustrative report record. Selected anonymised historical photographs were approved for public reuse by the owner. They are not AGA project examples. Original reports, site identifiers, financial figures and private source inventories are excluded. See ASSET-SOURCES.md and QA-REPORT.md.
+Four revised pages include an expanded aerial gallery, four dated construction project photographs, recurring capture options, a thermal reference gallery with filtering and enlargement, genuine thermal/visible-light pairs and an illustrative report record. Selected anonymised historical photographs were approved for public reuse by the owner. They are not AGA project examples. Original reports, site identifiers, financial figures and private source inventories are excluded. See ASSET-SOURCES.md and QA-REPORT.md.
+
+## Supplied construction media update — 10 December 2026
+
+The construction page now uses six owner-supplied photographs: four dated progress views and two field-operation views. A four-visit timeline replaces the six schematic stages. A pair of date selectors replaces the fictional comparison slider because the real viewpoints vary. A native enlargement dialog supports Escape, arrow navigation and focus restoration. New construction photography is also used in the service navigation and homepage construction panels. Images retain their original aspect ratio, with responsive 480/960/full-size WebP versions and stripped metadata.
+
+The six-second supplied planning clip is AI-generated (source metadata and visible watermark), labelled accordingly, and encoded as a 1.45 MB MP4. It loads on demand and does not autoplay. It is not presented as actual project footage.

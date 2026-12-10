@@ -1,78 +1,62 @@
 <script setup lang="ts">
-import { ref } from "vue";
+import { ref, nextTick, onBeforeUnmount } from "vue";
+import { X, ChevronLeft, ChevronRight, Expand } from "@lucide/vue";
 import AssetImage from "./AssetImage.vue";
-const stages = [
-  {
-    title: "Site preparation",
-    period: "Stage 1",
-    text: "Establish the site baseline, access and agreed capture area.",
-    image: "images/construction/stages/stage-1.svg",
-  },
-  {
-    title: "Foundation works",
-    period: "Stage 2",
-    text: "Record excavation, piling and foundation development as applicable.",
-    image: "images/construction/stages/stage-2.svg",
-  },
-  {
-    title: "Structural development",
-    period: "Stage 3",
-    text: "Document the developing structural frame and major work areas.",
-    image: "images/construction/stages/stage-3.svg",
-  },
-  {
-    title: "Building envelope & fa\u00e7ade",
-    period: "Stage 4",
-    text: "Record roof, envelope and fa\u00e7ade progress.",
-    image: "images/construction/stages/stage-4.svg",
-  },
-  {
-    title: "External works",
-    period: "Stage 5",
-    text: "Document external services, access routes and landscaping.",
-    image: "images/construction/stages/stage-5.svg",
-  },
-  {
-    title: "Project completion",
-    period: "Stage 6",
-    text: "Capture the completed development and organise the agreed handover records.",
-    image: "images/construction/stages/stage-6.svg",
-  },
-];
-const active = ref(0);
+import { constructionVisits as stages } from "../data/construction";
+const active = ref(0),
+  selected = ref(0),
+  dialog = ref<HTMLDialogElement>();
+let opener: HTMLElement | null = null;
 function select(index: number, focus = false) {
   active.value = index;
   if (focus) document.getElementById("milestone-" + index)?.focus();
 }
-function keys(event: KeyboardEvent, index: number) {
-  if (event.key === "ArrowRight") {
-    event.preventDefault();
-    select((index + 1) % stages.length, true);
-  }
-  if (event.key === "ArrowLeft") {
-    event.preventDefault();
-    select((index + stages.length - 1) % stages.length, true);
-  }
-  if (event.key === "Home") {
-    event.preventDefault();
-    select(0, true);
-  }
-  if (event.key === "End") {
-    event.preventDefault();
-    select(stages.length - 1, true);
+function keys(e: KeyboardEvent, index: number) {
+  let next = index;
+  if (e.key === "ArrowRight") next = (index + 1) % stages.length;
+  else if (e.key === "ArrowLeft")
+    next = (index + stages.length - 1) % stages.length;
+  else if (e.key === "Home") next = 0;
+  else if (e.key === "End") next = stages.length - 1;
+  else return;
+  e.preventDefault();
+  select(next, true);
+}
+async function open(e: MouseEvent) {
+  opener = e.currentTarget as HTMLElement;
+  selected.value = active.value;
+  await nextTick();
+  dialog.value?.showModal();
+  document.body.classList.add("lightbox-open");
+}
+function move(d: number) {
+  selected.value = (selected.value + d + stages.length) % stages.length;
+}
+function closed() {
+  document.body.classList.remove("lightbox-open");
+  opener?.focus();
+}
+function modalKeys(e: KeyboardEvent) {
+  if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+    e.preventDefault();
+    move(e.key === "ArrowLeft" ? -1 : 1);
   }
 }
+onBeforeUnmount(() => {
+  dialog.value?.close();
+  document.body.classList.remove("lightbox-open");
+});
 </script>
 <template>
   <div
-    class="timeline-tabs"
+    class="timeline-tabs actual-project-tabs"
     role="tablist"
-    aria-label="Illustrative construction milestones"
+    aria-label="Dated construction project photographs"
   >
     <button
       v-for="(stage, i) in stages"
       :id="'milestone-' + i"
-      :key="stage.title"
+      :key="stage.date"
       role="tab"
       :aria-selected="active === i"
       aria-controls="milestone-panel"
@@ -80,28 +64,75 @@ function keys(event: KeyboardEvent, index: number) {
       @click="select(i)"
       @keydown="keys($event, i)"
     >
-      <span>{{ stage.period }}</span>{{ stage.title }}
+      <span>{{ stage.period }}</span
+      >{{ stage.title }}
     </button>
   </div>
   <div
     id="milestone-panel"
-    class="timeline-panel"
+    class="timeline-panel actual-project-panel"
     role="tabpanel"
     :aria-labelledby="'milestone-' + active"
     tabindex="0"
   >
-    <AssetImage
-      :src="stages[active]!.image"
-      :alt="stages[active]!.title + ' — illustrative scene'"
-    />
+    <button
+      class="project-enlarge"
+      :aria-label="'Enlarge ' + stages[active]!.period + ' project photograph'"
+      @click="open"
+    >
+      <AssetImage
+        :src="stages[active]!.image"
+        :alt="
+          stages[active]!.title +
+          ' — supplied project photograph, ' +
+          stages[active]!.period
+        "
+      /><span><Expand :size="16" />Enlarge photograph</span>
+    </button>
     <div>
-      <p class="eyebrow">Illustrative workflow</p>
+      <p class="eyebrow">
+        <time :datetime="stages[active]!.date">{{
+          stages[active]!.period
+        }}</time>
+      </p>
       <h3>{{ stages[active]!.title }}</h3>
       <p>{{ stages[active]!.text }}</p>
       <p class="caption">
-        Illustrative stage diagrams, not an AGA project. Actual monitoring uses
-        dated photographs of the same site and agreed viewpoints.
+        Supplied project photography. Selected visits from the same development;
+        these four images do not document every stage or establish technical
+        compliance.
       </p>
     </div>
   </div>
+  <dialog
+    ref="dialog"
+    class="project-photo-dialog"
+    aria-labelledby="project-photo-title"
+    @close="closed"
+    @keydown="modalKeys"
+  >
+    <div class="project-dialog-top">
+      <h2 id="project-photo-title">
+        {{ stages[selected]!.period }} · {{ stages[selected]!.title }}
+      </h2>
+      <button aria-label="Close project photograph" @click="dialog?.close()">
+        <X :size="24" />
+      </button>
+    </div>
+    <AssetImage
+      :src="stages[selected]!.image"
+      :alt="stages[selected]!.title + ' — ' + stages[selected]!.period"
+      eager
+    />
+    <div class="project-dialog-bottom">
+      <button aria-label="Previous project photograph" @click="move(-1)">
+        <ChevronLeft :size="20" />Previous</button
+      ><span
+        >{{ selected + 1 }} / {{ stages.length }} · Supplied project
+        photography</span
+      ><button aria-label="Next project photograph" @click="move(1)">
+        Next<ChevronRight :size="20" />
+      </button>
+    </div>
+  </dialog>
 </template>

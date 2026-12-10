@@ -4,7 +4,7 @@ import AssetImage from "./AssetImage.vue";
 const industries = [
   {
     title: "Construction & infrastructure",
-    image: "images/construction/site.webp",
+    image: "images/construction/project/progress-2025-12.webp",
     text: "Repeat visits and agreed viewpoints support progress reports and milestone records.",
     uses: "Site overviews / Progress comparisons",
     route: "/construction-monitoring",
@@ -132,12 +132,19 @@ function keys(event: KeyboardEvent, index: number) {
               :src="industries[active]!.image"
               :alt="
                 industries[active]!.title +
-                ' — representative or historical reference image'
+                (active === 0
+                  ? ' — supplied project photograph'
+                  : active === 0
+                    ? ' — supplied project photograph'
+                    : active === 0
+                      ? ' — supplied project photograph'
+                      : ' — representative or historical reference image')
               " /></Transition
-          ><span class="image-credit"
-            >Representative / historical reference imagery · Not an AGA
-            project</span
-          >
+          ><span class="image-credit">{{
+            active === 0
+              ? "Supplied project photography"
+              : "Representative / historical reference imagery · Not an AGA project"
+          }}</span>
           <div class="industry-caption">
             <h3>{{ industries[active]!.title }}</h3>
             <p>{{ industries[active]!.text }}</p>

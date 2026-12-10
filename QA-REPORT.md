@@ -19,3 +19,9 @@ Selected photographs were visually inspected against all five supplied PDFs. Pub
 ## Limits
 
 This is a local Chromium-family browser review, not a cross-browser, screen-reader certification or field validation. Thermal source resolution limits enlargement. Six construction stages are distinct illustrative SVG diagrams, not newly supplied progress photographs. The separate matched comparison remains illustrative. The sample report is a designed example, not an issued AGA report. Current approval claims, historical savings figures and a video showreel require separate verified material. No new automated tests were added for these presentational changes.
+
+## Construction photograph update — 10 December 2026
+
+Supersedes the six-diagram and fictional-slider descriptions above. Current construction content uses four real supplied progress photographs and two field photographs, with a clearly labelled AI-generated planning clip. Reviewed original images and video frames/metadata. Month-level date labels accommodate the conflicting 2025 filename/modification dates. Viewpoints are not aligned, so comparison is side by side.
+
+Production Vue/TypeScript + Vite build passed. Construction page checked at 1920, 1440, 1280, 1024, 768, 390 and 320px with zero horizontal overflow. Desktop comparison and fieldwork views and full mobile page visually reviewed. Both date selectors, timeline mouse and arrow-key controls, modal next/previous, Escape and opener focus restoration checked. Video started from native keyboard controls with duration 6.041667 seconds and readyState 4; no playback error. No console errors/warnings or broken loaded images observed. A small-screen modal footer refinement follows this review and is spot-checked before release. No cross-browser or field validation is claimed.

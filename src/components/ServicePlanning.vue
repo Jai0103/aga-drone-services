@@ -39,7 +39,11 @@ defineProps<{ service: Service }>();
         <figure class="handover-visual">
           <AssetImage :src="service.image" :alt="service.alt" />
           <figcaption>
-            Illustrative visual record.<br /><span
+            {{
+              service.slug === "construction-monitoring"
+                ? "Supplied project photograph."
+                : "Illustrative visual record."
+            }}<br /><span
               >Final folders, formats and naming conventions are agreed with
               your team.</span
             >

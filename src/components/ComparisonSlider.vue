@@ -1,45 +1,57 @@
 <script setup lang="ts">
 import { ref } from "vue";
-import { ChevronsLeftRight } from "@lucide/vue";
 import AssetImage from "./AssetImage.vue";
-const position = ref(50);
+import { constructionVisits } from "../data/construction";
+const earlier = ref(0),
+  later = ref(3);
 </script>
 <template>
-  <figure class="comparison-figure">
-    <div class="comparison">
+  <div class="project-comparison-controls">
+    <label
+      >First visit<select v-model.number="earlier">
+        <option
+          v-for="(visit, i) in constructionVisits"
+          :key="visit.date"
+          :value="i"
+        >
+          {{ visit.period }}
+        </option>
+      </select></label
+    >
+    <label
+      >Second visit<select v-model.number="later">
+        <option
+          v-for="(visit, i) in constructionVisits"
+          :key="visit.date"
+          :value="i"
+        >
+          {{ visit.period }}
+        </option>
+      </select></label
+    >
+  </div>
+  <div class="project-comparison-pair">
+    <figure v-for="(index, panel) in [earlier, later]" :key="panel">
       <AssetImage
-        class="comparison-base"
-        src="images/construction/stage-later.webp"
-        alt="Illustrative later construction stage"
+        :src="constructionVisits[index]!.image"
+        :alt="
+          constructionVisits[index]!.title +
+          ' — ' +
+          constructionVisits[index]!.period
+        "
       />
-      <div
-        class="comparison-overlay"
-        :style="{ clipPath: `inset(0 ${100 - position}% 0 0)` }"
-      >
-        <AssetImage
-          src="images/construction/site.webp"
-          alt="Illustrative earlier construction stage"
-        />
-      </div>
-      <span class="compare-label before">Earlier stage · illustration</span
-      ><span class="compare-label after">Later stage · illustration</span>
-      <div class="comparison-line" :style="{ left: position + '%' }">
-        <span><ChevronsLeftRight :size="22" /></span>
-      </div>
-      <input
-        v-model.number="position"
-        class="comparison-input"
-        type="range"
-        min="0"
-        max="100"
-        aria-label="Compare illustrative construction stages"
-        :aria-valuetext="`${position}% earlier stage visible`"
-      />
-    </div>
-    <figcaption class="caption">
-      Drag across the image, or use the arrow keys after focusing the slider.
-      AI-generated sample stages demonstrate the interaction; they are not a
-      measured comparison or an AGA project.
-    </figcaption>
-  </figure>
+      <figcaption>
+        <time :datetime="constructionVisits[index]!.date">{{
+          constructionVisits[index]!.period
+        }}</time
+        ><span>{{ constructionVisits[index]!.title }}</span>
+      </figcaption>
+    </figure>
+  </div>
+  <p class="caption">
+    Real photographs of the same development, supplied for this website.
+    Viewpoint and framing vary between visits; the images are shown separately
+    and are not a survey-aligned overlay. Selected monthly records are shown;
+    exact capture dates are not asserted.
+  </p>
 </template>

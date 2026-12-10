@@ -1557,4 +1557,232 @@ p {
     animation: none !important;
   }
 }
-.technical-industry > .asset-image, .mega-service[href*="pest-monitoring"] > .asset-image{background:#080b10}.technical-industry img,.mega-service[href*="pest-monitoring"] img{object-fit:contain}.signature-tabs button[aria-selected="true"]>span{color:#a6c7e2}.opening-bottom>span{max-width:55%;overflow-wrap:anywhere}
+.technical-industry > .asset-image,
+.mega-service[href*="pest-monitoring"] > .asset-image {
+  background: #080b10;
+}
+.technical-industry img,
+.mega-service[href*="pest-monitoring"] img {
+  object-fit: contain;
+}
+.signature-tabs button[aria-selected="true"] > span {
+  color: #a6c7e2;
+}
+.opening-bottom > span {
+  max-width: 55%;
+  overflow-wrap: anywhere;
+}
+
+/* Supplied construction project photography */
+.project-comparison-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.project-comparison-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #4c6275;
+  font-size: 0.875rem;
+}
+.project-comparison-controls select {
+  font: inherit;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  background: #fff;
+  color: #252a31;
+  border: 1px solid #bdcbd6;
+}
+.project-comparison-pair,
+.construction-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.project-comparison-pair .asset-image,
+.construction-field-grid .asset-image {
+  aspect-ratio: 4/3;
+  background: #101823;
+}
+.project-comparison-pair img,
+.construction-field-grid img {
+  object-fit: contain;
+}
+.project-comparison-pair figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 15px 0 24px;
+  font-size: 0.875rem;
+}
+.project-comparison-pair time {
+  font-weight: 650;
+  color: #345f80;
+}
+.journal-timeline .actual-project-tabs {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.project-enlarge {
+  display: block;
+  position: relative;
+  text-align: left;
+  width: 100%;
+  background: #101823;
+  border: 0;
+  cursor: zoom-in;
+}
+.project-enlarge > .asset-image {
+  aspect-ratio: 4/3;
+}
+.project-enlarge img {
+  object-fit: contain;
+}
+.project-enlarge > span {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #0b1424e8;
+  color: #fff;
+  padding: 10px 13px;
+  font-size: 0.8125rem;
+}
+.project-photo-dialog {
+  margin: auto;
+  width: min(1240px, 94vw);
+  max-width: 94vw;
+  max-height: 94dvh;
+  background: #0b1424;
+  color: #fff;
+  border: 1px solid #53687d;
+  padding: 20px;
+  overflow: auto;
+}
+.project-photo-dialog::backdrop {
+  background: #03060be8;
+}
+.project-photo-dialog > .asset-image {
+  height: min(66dvh, 780px);
+}
+.project-photo-dialog img {
+  object-fit: contain;
+}
+.project-dialog-top,
+.project-dialog-bottom {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+.project-dialog-top h2 {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+.project-photo-dialog button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  background: transparent;
+  border: 1px solid #53687d;
+  min-height: 44px;
+  padding: 8px;
+  cursor: pointer;
+}
+.project-dialog-bottom span {
+  font-size: 0.8125rem;
+  text-align: center;
+}
+.construction-fieldwork {
+  background: #eef2f4;
+}
+.construction-field-grid figcaption,
+.construction-planning-film figcaption {
+  font-size: 0.8125rem;
+  color: #52677a;
+  padding-top: 14px;
+}
+.construction-planning-film {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  margin-top: 80px;
+}
+.construction-planning-film h3 {
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  margin-bottom: 24px;
+}
+.construction-planning-film video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #0b1424;
+}
+.construction-planning-film .caption {
+  margin-top: 24px;
+}
+.journal-panorama img {
+  object-position: center 48%;
+}
+@media (max-width: 1000px) {
+  .construction-planning-film {
+    gap: 35px;
+  }
+  .journal-timeline .actual-project-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .project-comparison-pair,
+  .construction-field-grid,
+  .construction-planning-film {
+    grid-template-columns: 1fr;
+  }
+  .project-comparison-controls {
+    gap: 12px;
+  }
+  .construction-planning-film {
+    margin-top: 50px;
+    gap: 25px;
+  }
+  .project-photo-dialog {
+    padding: 12px;
+  }
+  .project-dialog-top h2 {
+    font-size: 1rem;
+  }
+  .project-dialog-bottom span {
+    font-size: 0.75rem;
+  }
+  .project-dialog-bottom {
+    gap: 6px;
+  }
+}
+
+.project-photo-dialog > .asset-image {
+  height: auto;
+  aspect-ratio: 4/3;
+  max-height: 66dvh;
+  background: #080b10;
+}
+@media (max-width: 480px) {
+  .project-dialog-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .project-dialog-bottom span {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  .project-dialog-bottom button:last-child {
+    justify-content: flex-end;
+  }
+}

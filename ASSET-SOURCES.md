@@ -75,3 +75,23 @@ Pexels permits free use under https://www.pexels.com/license/ (checked for this 
 ## Future original photography
 
 Replace the six construction diagrams only with six approved photographs documenting the same site through preparation, foundations, structure, enclosure, external works and completion. Use consistent framing, direction and target footprint; minimum 1600px width preferred. Obtain publication permission and remove private site identifiers. Update all diagram/illustration labels when replacing assets. Approved original video footage is required before adding a showreel.
+
+## Supplied construction photographs — current page update
+
+The owner supplied these photographs and authorised their use on the construction progress website on 10 December 2026. They replace the fictional hero/comparison and stage diagrams in the current construction page. No specific contract, client relationship, completion certification or capture date beyond the supplied month is asserted. Existing unused illustrations remain archived assets.
+
+| File under public/images/construction/project/ | Supplied source | Use |
+|---|---|---|
+| progress-2025-11.webp | 5-11-25.1.JPG | Structural progress / timeline / comparison |
+| progress-2025-12.webp | 19-12-25.1.JPG | Roof framing / timeline / comparison / homepage industry panel |
+| progress-2026-04.webp | 2026-04-29_3.JPG | Envelope and adjacent works / timeline / comparison |
+| progress-2026-11.webp | 2026-11-24_1.JPG | Later exterior / hero / service panels / timeline / comparison |
+| aga-field-operation.webp | prototype web.jpg | Field operation photograph |
+| drone-launch-area.webp | Owner-supplied launch-mat photograph | Launch-area preparation photograph |
+| planning-video-poster.webp | Frame from supplied AI-generated clip | Labelled native video poster |
+
+Photo processing: orientation respected, original 4:3 ratio retained, WebP quality 85, 480px and 960px variants plus up to 1920px full version, metadata stripped. No generated detail, scene alterations or alignment warps. The 2025 filenames and embedded modification dates differ by two days; month labels avoid asserting unverified exact dates. April and November 2026 agree by month in both sources. The Drive folder was reviewed and contains further dated visits; its selected original download timed out. This release uses the six locally supplied photographs, not Drive thumbnails or screenshots.
+
+`public/videos/construction-planning-illustration.mp4` derives from `person-tapping-tablet-orbit.mp4`: source 1440×1440, 6.04 seconds, silent H.264; web version 960×960, H.264, faststart, approximately 1.45 MB. Source AIGC metadata and visible watermark identify generated content. The on-page caption explicitly discloses this. It is separate from the real photographs and is not evidence of actual operations or software capability.
+
+The previous future-photo specification is superseded for the current four-visit timeline. Additional stages should only be added when actual approved images document those stages.
