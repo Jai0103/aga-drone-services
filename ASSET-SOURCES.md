@@ -26,7 +26,7 @@ Replacing an illustration with an actual AGA image also requires reviewing its a
 
 If an image is missing or fails to load, AssetImage.vue displays a local text fallback with the intended subject and an awaiting-upload message. The rest of the site remains functional.
 
-The gallery reuses approved page assets. The video showcase deliberately uses a static poster with a visible placeholder message; there is no fake playback control. Four timeline stages intentionally reuse the two construction illustrations and are labelled as samples.
+The aerial gallery combines existing labelled illustrations with three distinct representative stock photographs. No video player is shown. The six-stage timeline uses six distinct inline SVG diagrams; the separate construction comparison retains its two illustrative images.
 
 ## Fonts
 
@@ -37,3 +37,41 @@ Inter and Manrope are served locally from `public/fonts/`. They were obtained fr
 Checked against the official AGA site on 9 December 2026: about, drone courses, news, blog, FAQ and contact routes in `src/data/company.ts`. The official homepage and contact page list `enquiry@apolloglobalacademy.com` and `+65 6661 0683`.
 
 The homepage references `/drone-courses/`, but that route failed the request check; the prototype uses the verified `/aga-drone-courses/` route instead. The latter describes AGA's drone training and assessment background. This prototype deliberately omits current UATO/UABTO certification badges and approval claims pending independent verification of current CAAS listings. Training approval does not authorise all commercial flights.
+
+## Approved historical thermal references
+
+The owner approved anonymised public reuse on 10 December 2026. These photographs illustrate historical third-party reference material, not AGA projects, current site findings or equipment ownership. Only selected photograph regions are published; original reports, maps, contractor branding, site names and financial information are excluded. The detailed provenance inventory is retained privately outside this repository. Temperature palettes and observation markers are preserved. Lossless WebP conversion is used. Some original photographs are low resolution; enlargement adds no detail. Comparison pairs are separate captures and are not presented as pixel-aligned overlays.
+
+| File | Dimensions | Caption / placement |
+|---|---|---|
+| `thermal-night-rodent-monitoring.webp` | 1751 × 1101 | Historical thermal reference: a highlighted observation at a waste collection area. Thermal hero / service navigation |
+| `thermal-multiple-rodent-observations.webp` | 1487 × 991 | Historical thermal reference with several marked observations. Inspection gallery |
+| `thermal-rodent-vegetation.webp` | 1495 × 1125 | Historical thermal observation across a grassed area adjoining drainage. Rodent application / gallery |
+| `thermal-visual-bin-centre.webp` | 702 × 284 | Historical paired thermal and visible-light reference near a waste collection area. Gallery / reporting example |
+| `thermal-rodent-bin-centre.webp` | 355 × 284 | Thermal view from the historical waste collection reference. Matched comparison |
+| `visual-rodent-bin-centre.webp` | 347 × 284 | Visible-light view from the same historical reference panel. Matched comparison |
+| `thermal-rodent-drainage.webp` | 650 × 515 | Historical thermal reference showing a marked observation near drainage. Gallery |
+| `thermal-visual-vegetation.webp` | 724 × 284 | Historical paired reference around vegetation and ground-level infrastructure. Gallery |
+| `thermal-visual-vacant-land.webp` | 708 × 298 | Historical paired reference across vacant land. Gallery |
+| `thermal-visual-stagnant-water.webp` | 698 × 254 | Historical paired imagery associated with potential water accumulation. Water application / gallery |
+| `thermal-stagnant-water.webp` | 349 × 254 | Thermal view from the historical water accumulation reference. Matched comparison |
+| `visual-stagnant-water.webp` | 349 × 254 | Visible-light view from the same historical reference panel. Matched comparison |
+| `thermal-visual-construction-drain.webp` | 584 × 469 | Historical thermal and visible-light reference of construction drainage. Gallery |
+| `thermal-potential-burrow.webp` | 455 × 385 | Historical reference categorised as a potential burrow; ground verification is necessary. Burrow application / gallery |
+| `thermal-litter-observation.webp` | 442 × 387 | Historical reference categorised as litter; this image alone cannot identify waste type. Environmental application / gallery |
+
+All files above are in `public/images/pest-monitoring/thermal/`. No thermal findings have been generated or enhanced with AI.
+
+## Representative stock photography
+
+Pexels permits free use under https://www.pexels.com/license/ (checked for this release). These images are representative scenes and do not imply an AGA commission or endorsement. Local 480px and 960px variants are supplied for responsive loading.
+
+| File in public/images/aerial/ | Photographer | Source |
+|---|---|---|
+| urban-landscape.webp | Ravish Maqsood | https://www.pexels.com/photo/aerial-view-of-city-buildings-11777909/ |
+| infrastructure.webp | 博幸 中丸 | https://www.pexels.com/photo/benjamin-sheares-bridge-in-singapore-16805865/ |
+| residential-architecture.webp | Alex Qian | https://www.pexels.com/photo/aerial-shot-of-buildings-2325876/ |
+
+## Future original photography
+
+Replace the six construction diagrams only with six approved photographs documenting the same site through preparation, foundations, structure, enclosure, external works and completion. Use consistent framing, direction and target footprint; minimum 1600px width preferred. Obtain publication permission and remove private site identifiers. Update all diagram/illustration labels when replacing assets. Approved original video footage is required before adding a showreel.

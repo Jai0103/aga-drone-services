@@ -24,7 +24,7 @@ const router = createRouter({
       path: "/pest-monitoring",
       name: "pest",
       component: () => import("../views/PestMonitoringView.vue"),
-      meta: { title: "Drone Pest Control Monitoring" },
+      meta: { title: "Drone Pest Control & Thermal Monitoring" },
     },
     {
       path: "/:pathMatch(.*)*",
@@ -57,7 +57,39 @@ const router = createRouter({
     return { top: 0 };
   },
 });
+const descriptions: Record<string, string> = {
+  home: "Commercial drone services in Singapore: aerial imaging, construction progress documentation and thermal pest monitoring.",
+  aerial:
+    "Professional aerial photography and cinematic videography for property presentations, corporate communications and commercial marketing.",
+  construction:
+    "Scheduled aerial construction documentation, milestone imagery, progress comparisons and organised project records.",
+  pest: "Drone Pest Control & Thermal Monitoring: thermal and visible-light observations for pest, vector, municipal and facilities teams in Singapore.",
+};
 router.afterEach((to) => {
   document.title = `${String(to.meta.title)} | Apollo Global Academy`;
+  const description =
+    descriptions[String(to.name)] ||
+    "Apollo Global Academy commercial drone services.";
+  for (const [name, content] of [
+    ["description", description],
+    ["og:title", document.title],
+    ["og:description", description],
+    ["og:type", "website"],
+    ["og:url", location.href],
+    ["twitter:card", "summary_large_image"],
+    ["twitter:title", document.title],
+    ["twitter:description", description],
+  ]) {
+    const property = name.startsWith("og:");
+    let tag = document.head.querySelector<HTMLMetaElement>(
+      `meta[${property ? "property" : "name"}="${name}"]`,
+    );
+    if (!tag) {
+      tag = document.createElement("meta");
+      tag.setAttribute(property ? "property" : "name", name);
+      document.head.appendChild(tag);
+    }
+    tag.content = content;
+  }
 });
 export default router;

@@ -5,44 +5,66 @@ const industries = [
   {
     title: "Construction & infrastructure",
     image: "images/construction/site.webp",
-    text: "Keep a consistent visual record as a site develops. Agreed viewpoints and periodic visits support progress reviews and stakeholder updates.",
-    uses: "Site overviews / Milestone records / Progress comparisons",
+    text: "Repeat visits and agreed viewpoints support progress reports and milestone records.",
+    uses: "Site overviews / Progress comparisons",
     route: "/construction-monitoring",
   },
   {
     title: "Property development",
-    image: "images/aerial/architecture.webp",
-    text: "Show a development in its wider setting. Architectural photography and aerial footage help communicate scale, context and the character of a place.",
-    uses: "Property presentations / Architectural features / Development showcases",
+    image: "images/aerial/residential-architecture.webp",
+    text: "Show the architectural form, setting and location context of a development.",
+    uses: "Property presentations / Architectural features",
+    route: "/aerial-photography",
+  },
+  {
+    title: "Commercial real estate",
+    image: "images/aerial/urban-landscape.webp",
+    text: "Create an organised image library for commercial property presentations and marketing.",
+    uses: "Property context / Promotional content",
     route: "/aerial-photography",
   },
   {
     title: "Facilities management",
     image: "images/pest-monitoring/rooftop.webp",
-    text: "Review selected external areas that are difficult to see from the ground. Visual records help facilities professionals decide where closer inspection is needed.",
-    uses: "Roof visibility / Drainage review / Follow-up planning",
+    text: "Document selected external areas and environmental concerns for follow-up inspection.",
+    uses: "External areas / Maintenance planning",
     route: "/pest-monitoring",
   },
   {
-    title: "Commercial & industrial property",
-    image: "images/home/operator.webp",
-    text: "Plan capture around site access, occupants and operational activity. Agree the views and deliverables that best support your property or facilities team.",
-    uses: "External perspectives / Planned site capture / Organised visual records",
-    route: "/aerial-photography",
-  },
-  {
-    title: "Pest management",
-    image: "images/pest-monitoring/rooftop.webp",
-    text: "Add an aerial observation layer to an existing pest management programme. Images support professional review; they do not confirm breeding or diagnose infestation.",
-    uses: "Potential review areas / Annotated images / Periodic comparison",
+    title: "Municipal services",
+    image: "images/pest-monitoring/thermal/thermal-rodent-vegetation.webp",
+    text: "Thermal and visible-light records support review across open spaces, drainage and waste collection areas.",
+    uses: "Area coverage / Targeted ground verification",
     route: "/pest-monitoring",
   },
   {
-    title: "Corporate communications",
+    title: "Environmental & vector management",
+    image: "images/pest-monitoring/thermal/thermal-visual-stagnant-water.webp",
+    text: "Review potential water accumulation and visible environmental conditions for qualified assessment.",
+    uses: "Water observations / Environmental review",
+    route: "/pest-monitoring",
+  },
+  {
+    title: "Pest control service providers",
+    image:
+      "images/pest-monitoring/thermal/thermal-night-rodent-monitoring.webp",
+    text: "Add suitable night-time thermal observation to an existing ground inspection programme.",
+    uses: "Thermograms / Ground follow-up planning",
+    route: "/pest-monitoring",
+  },
+  {
+    title: "Corporate marketing & communications",
     image: "images/aerial/architecture.webp",
-    text: "Build a purposeful library of aerial imagery for presentations, corporate stories and promotional content, with the required usage and editing agreed in advance.",
-    uses: "Corporate films / Campaign imagery / Presentation assets",
+    text: "Plan stills and footage around the audience, publication channels and campaign requirements.",
+    uses: "Campaign imagery / Corporate films",
     route: "/aerial-photography",
+  },
+  {
+    title: "Industrial facilities",
+    image: "images/aerial/infrastructure.webp",
+    text: "Coordinate imaging and environmental monitoring around site access and operational activity.",
+    uses: "Agreed capture zones / Organised records",
+    route: "/pest-monitoring",
   },
 ];
 const active = ref(0);
@@ -67,7 +89,7 @@ function keys(event: KeyboardEvent, index: number) {
   <section class="section industry-experience">
     <div class="wrap">
       <div class="chapter-heading">
-        <p class="eyebrow">04 / Industry applications</p>
+        <p class="eyebrow">Industry applications</p>
         <h2>A different view.<br />For your working world.</h2>
       </div>
       <div class="industry-composition">
@@ -88,13 +110,18 @@ function keys(event: KeyboardEvent, index: number) {
             @click="select(i)"
             @keydown="keys($event, i)"
           >
-            <span>{{ industry.title }}</span
-            ><span aria-hidden="true">{{ active === i ? "−" : "+" }}</span>
+            <span>{{ industry.title }}</span><span aria-hidden="true">{{
+              active === i ? "−" : "+"
+            }}</span>
           </button>
         </div>
         <div
           id="industry-panel"
           class="industry-panel"
+          :class="{
+            'technical-industry':
+              industries[active]!.image.includes('/thermal/'),
+          }"
           role="tabpanel"
           :aria-labelledby="'industry-' + active"
           tabindex="0"
@@ -104,10 +131,12 @@ function keys(event: KeyboardEvent, index: number) {
               :key="industries[active]!.image"
               :src="industries[active]!.image"
               :alt="
-                industries[active]!.title + ' — AI-generated illustration'
+                industries[active]!.title +
+                ' — representative or historical reference image'
               " /></Transition
           ><span class="image-credit"
-            >Illustrative imagery · Not a client project</span
+            >Representative / historical reference imagery · Not an AGA
+            project</span
           >
           <div class="industry-caption">
             <h3>{{ industries[active]!.title }}</h3>

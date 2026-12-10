@@ -22,8 +22,13 @@ defineProps<{
         <h1>{{ title }}</h1>
         <div class="opening-aside">
           <p>{{ description }}</p>
-          <a :href="company.contact" class="button button-white"
-            >Discuss your project</a
+          <RouterLink
+            class="button button-white hero-primary"
+            :to="{ path: '/', hash: '#services' }"
+            >Explore Our Services</RouterLink
+          >
+          <a :href="company.contact" class="text-link hero-secondary"
+            >Discuss Your Project</a
           >
         </div>
       </div>
@@ -31,7 +36,7 @@ defineProps<{
         <RouterLink
           :to="{ path: '/', hash: '#services' }"
           class="opening-scroll"
-          >Explore the perspective<span aria-hidden="true"></span></RouterLink
+          >Explore Our Services<span aria-hidden="true"></span></RouterLink
         ><span>AI-generated illustration<br />Not an AGA operation</span>
       </div>
     </div>

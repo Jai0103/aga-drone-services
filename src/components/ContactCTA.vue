@@ -10,15 +10,16 @@ import { company } from "../data/company";
     />
     <div class="closing-shade"></div>
     <div class="wrap closing-content">
-      <p class="eyebrow">The next perspective is yours</p>
-      <h2>Let’s see what’s<br />possible.</h2>
+      <p class="eyebrow">Plan your next assignment</p>
+      <h2>Discuss Your<br />Project.</h2>
       <div class="closing-bottom">
         <p>
-          Tell us what you need to see, document or communicate. We’ll help
-          define a service around your site and your business.
+          Share the project location, required service, intended application,
+          preferred schedule, monitoring frequency and deliverables. Our team
+          will discuss the scope and operational requirements.
         </p>
         <a class="button button-white" :href="company.contact"
-          >Start a conversation</a
+          >Discuss Your Project</a
         >
       </div>
       <span class="closing-credit"

@@ -4,27 +4,39 @@ import AssetImage from "./AssetImage.vue";
 const stages = [
   {
     title: "Site preparation",
-    period: "Sample milestone A",
-    text: "Establish a baseline record of site access, surroundings and the agreed capture area.",
-    image: "images/construction/site.webp",
+    period: "Stage 1",
+    text: "Establish the site baseline, access and agreed capture area.",
+    image: "images/construction/stages/stage-1.svg",
   },
   {
-    title: "Structural works",
-    period: "Sample milestone B",
-    text: "Record the developing structure from agreed viewpoints for stakeholder updates.",
-    image: "images/construction/site.webp",
+    title: "Foundation works",
+    period: "Stage 2",
+    text: "Record excavation, piling and foundation development as applicable.",
+    image: "images/construction/stages/stage-2.svg",
   },
   {
-    title: "Building envelope",
-    period: "Sample milestone C",
-    text: "Document the external form as façade and roof works progress.",
-    image: "images/construction/stage-later.webp",
+    title: "Structural development",
+    period: "Stage 3",
+    text: "Document the developing structural frame and major work areas.",
+    image: "images/construction/stages/stage-3.svg",
   },
   {
-    title: "Completion review",
-    period: "Sample milestone D",
-    text: "Create a final aerial record and organise the agreed project media for handover.",
-    image: "images/construction/stage-later.webp",
+    title: "Building envelope & fa\u00e7ade",
+    period: "Stage 4",
+    text: "Record roof, envelope and fa\u00e7ade progress.",
+    image: "images/construction/stages/stage-4.svg",
+  },
+  {
+    title: "External works",
+    period: "Stage 5",
+    text: "Document external services, access routes and landscaping.",
+    image: "images/construction/stages/stage-5.svg",
+  },
+  {
+    title: "Project completion",
+    period: "Stage 6",
+    text: "Capture the completed development and organise the agreed handover records.",
+    image: "images/construction/stages/stage-6.svg",
   },
 ];
 const active = ref(0);
@@ -68,8 +80,7 @@ function keys(event: KeyboardEvent, index: number) {
       @click="select(i)"
       @keydown="keys($event, i)"
     >
-      <span>{{ stage.period }}</span
-      >{{ stage.title }}
+      <span>{{ stage.period }}</span>{{ stage.title }}
     </button>
   </div>
   <div
@@ -88,8 +99,8 @@ function keys(event: KeyboardEvent, index: number) {
       <h3>{{ stages[active]!.title }}</h3>
       <p>{{ stages[active]!.text }}</p>
       <p class="caption">
-        Sample milestones only. No actual dates, client or completed project are
-        represented. Images are reused to demonstrate the timeline.
+        Illustrative stage diagrams, not an AGA project. Actual monitoring uses
+        dated photographs of the same site and agreed viewpoints.
       </p>
     </div>
   </div>

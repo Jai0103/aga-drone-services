@@ -1,0 +1,1560 @@
+/* Commercial service refinement. Technical images retain their original palette. */
+:root {
+  --aga-accent: #345f80;
+  --aga-paper: #f3f5f6;
+  --aga-header-height: 86px;
+  --aga-section-space: clamp(3.5rem, 6vw, 6.5rem);
+  --aga-heading-display: clamp(2.2rem, 4vw, 4rem);
+  --aga-heading-section: clamp(2rem, 3.2vw, 3.3rem);
+  --aga-label-size: 0.875rem;
+}
+body {
+  font-size: 1rem;
+}
+p {
+  line-height: 1.75;
+}
+.eyebrow {
+  font-family: var(--aga-font-body);
+  font-size: 0.875rem !important;
+  text-transform: none;
+  letter-spacing: 0.055em;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+.caption,
+.image-credit {
+  font-size: 0.8125rem !important;
+}
+.chapter-heading {
+  margin-bottom: 42px;
+}
+.chapter-heading h2 {
+  margin-bottom: 20px;
+}
+.atelier-header .brand {
+  width: 190px;
+}
+.atelier-header .primary-nav {
+  gap: 20px;
+}
+.atelier-header .primary-nav .nav-contact {
+  font-size: 0.8125rem;
+  padding: 13px 17px;
+}
+.atelier-header .primary-nav .nav-contact:hover {
+  background: #345f80;
+}
+.mega-index {
+  font-family: Inter, Arial, sans-serif;
+  font-size: 0.8125rem;
+  letter-spacing: 0;
+}
+.mega-service p {
+  font-size: 0.875rem;
+}
+.mega-foot {
+  font-size: 0.8125rem;
+}
+.mega-service h3 {
+  font-size: 1rem;
+}
+.mega-service.router-link-active {
+  border-bottom: 2px solid #345f80;
+}
+.opening-scene {
+  height: min(800px, calc(100svh - var(--aga-header-height)));
+  min-height: 650px;
+}
+.opening-composition {
+  min-height: 650px;
+  padding-block: 36px 24px;
+}
+.opening-title {
+  grid-template-columns: 1.25fr 1fr;
+  gap: 70px;
+  margin-bottom: 48px;
+}
+.opening-title h1 {
+  font-size: clamp(2.8rem, 5.5vw, 5.6rem);
+  line-height: 1.08;
+}
+.opening-aside {
+  max-width: 410px;
+}
+.opening-aside p {
+  font-size: 1.0625rem;
+}
+.hero-secondary {
+  color: white;
+  display: block;
+  width: max-content;
+  margin-top: 20px;
+  border-color: #acc3d8;
+}
+.hero-primary {
+  margin-top: 10px;
+}
+.opening-bottom {
+  font-size: 0.8125rem;
+}
+.opening-bottom > span {
+  font-size: 0.75rem;
+}
+.opening-composition > .eyebrow {
+  font-size: 0.875rem;
+}
+.brand-editorial h2 {
+  font-size: var(--aga-heading-display);
+}
+.brand-editorial-layout {
+  margin-top: 45px;
+  gap: 80px;
+  grid-template-columns: 1fr 1fr;
+}
+.brand-statement {
+  max-width: 520px;
+}
+.brand-statement .lead {
+  font-size: 1.45rem;
+}
+.brand-statement > p:not(.lead) {
+  font-size: 1rem;
+}
+.brand-portrait > .asset-image {
+  aspect-ratio: 5/4;
+  max-height: 470px;
+}
+.brand-principles {
+  font-size: 0.875rem;
+}
+.brand-portrait figcaption,
+.brand-portrait figcaption span {
+  font-size: 0.8125rem;
+}
+.signature-section h2 {
+  font-size: var(--aga-heading-display);
+}
+.signature-tabs {
+  gap: 30px;
+}
+.signature-tabs strong {
+  font-size: 1.2rem;
+}
+.signature-picture {
+  height: 440px;
+}
+.signature-photo-label {
+  font-family: Inter, Arial, sans-serif;
+  font-size: 0.8125rem;
+  letter-spacing: 0;
+}
+.signature-editorial {
+  grid-template-columns: 0.35fr 1fr 1fr;
+  gap: 35px;
+  padding-block: 40px;
+}
+.signature-editorial h3 {
+  font-size: clamp(1.8rem, 2.6vw, 2.8rem);
+}
+.signature-tabs button > span {
+  font-size: 0.875rem;
+}
+.signature-editorial > div > p,
+.signature-editorial .signature-value {
+  font-size: 1rem;
+}
+.industry-composition {
+  grid-template-columns: 0.8fr 1.5fr;
+  gap: 55px;
+}
+.industry-selector button {
+  padding: 16px 0;
+  min-height: 54px;
+}
+.industry-panel > .asset-image {
+  aspect-ratio: 4/3;
+}
+.industry-caption .industry-uses {
+  font-size: 0.8125rem;
+}
+.enquiry-editorial-grid {
+  gap: 70px;
+}
+.approach-grid h3::before {
+  font-size: 0.8125rem;
+  margin-bottom: 20px;
+}
+.approach-grid p {
+  font-size: 1rem;
+}
+.process-note p {
+  font-size: 0.875rem;
+}
+.closing-scene,
+.closing-content {
+  min-height: 440px;
+}
+.closing-content {
+  padding-block: 50px 25px;
+}
+.closing-content h2 {
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  margin-block: 10px 30px;
+}
+.closing-bottom {
+  align-items: center;
+}
+.closing-credit {
+  font-size: 0.75rem;
+}
+.portfolio-opening {
+  padding-top: calc(var(--aga-header-height) + 45px);
+}
+.portfolio-opening h1 {
+  font-size: clamp(3rem, 6vw, 6rem);
+  max-width: 1200px;
+  margin-bottom: 30px;
+}
+.portfolio-opening-bottom {
+  margin-bottom: 42px;
+}
+.portfolio-panorama {
+  height: 470px;
+}
+.portfolio-gallery-heading {
+  grid-template-columns: 0.6fr 1fr 1fr;
+  gap: 35px;
+}
+.portfolio-page .gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.portfolio-page .gallery-item:first-child {
+  grid-column: auto;
+  grid-row: auto;
+}
+.portfolio-page .gallery-item .asset-image,
+.portfolio-page .gallery-item:first-child .asset-image {
+  min-height: 0;
+  aspect-ratio: 4/4.2;
+  width: 100%;
+}
+.portfolio-page .gallery-item > span {
+  font-size: 0.875rem;
+}
+.journal-opening {
+  padding-top: calc(var(--aga-header-height) + 45px);
+}
+.journal-title {
+  gap: 65px;
+  grid-template-columns: 1.3fr 1fr;
+  margin-block: 30px;
+}
+.journal-title h1 {
+  font-size: clamp(2.7rem, 4.8vw, 5rem);
+}
+.journal-register {
+  font-size: 0.8125rem;
+  margin-top: 30px;
+}
+.journal-panorama {
+  height: 470px;
+}
+.journal-timeline .timeline-tabs {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+}
+.journal-timeline .timeline-tabs button {
+  font-size: 0.9375rem;
+}
+.journal-timeline .timeline-tabs span {
+  font-size: 0.8125rem;
+}
+.journal-timeline .timeline-panel > .asset-image {
+  aspect-ratio: 1100/650;
+}
+.timeline-panel .caption {
+  font-size: 0.8125rem;
+}
+.timeline-panel h3 {
+  font-size: 1.9rem;
+}
+.dossier-intro {
+  gap: 70px;
+}
+.dossier-intro .lead {
+  font-size: 1.125rem;
+}
+.editorial-accordion h3 {
+  font-size: 1.25rem;
+}
+.editorial-accordion summary {
+  padding-block: 24px;
+}
+.accordion-index {
+  font-size: 0.8125rem;
+}
+.dossier-applications {
+  gap: 50px;
+}
+.dossier-scope {
+  margin-top: 45px;
+  padding-top: 35px;
+}
+.dossier-benefits li {
+  font-size: 1rem;
+}
+.handover-editorial-grid {
+  gap: 70px;
+}
+.handover-records article h3 {
+  font-size: 1.6rem;
+}
+.handover-records article p,
+.handover-original ul {
+  font-size: 1rem;
+}
+.handover-visual figcaption {
+  font-size: 0.8125rem;
+}
+.handover-record-index {
+  font-family: Inter, Arial, sans-serif;
+  font-size: 0.8125rem;
+  letter-spacing: 0;
+}
+.preparation-editorial li {
+  font-size: 1rem;
+}
+.atelier-footer .footer-grid {
+  padding-block: 45px;
+  gap: 40px;
+}
+.atelier-footer a:not(.footer-logo-panel),
+.atelier-footer h3 {
+  font-size: 0.9375rem;
+}
+.atelier-footer .footer-disclosure,
+.footer-colophon > .wrap {
+  font-size: 0.8125rem;
+}
+.footer-signature {
+  padding-block: 40px;
+}
+.footer-signature > p {
+  font-size: 2rem;
+}
+.footer-colophon > .wrap {
+  min-height: 60px;
+}
+.footer-editorial-note > p {
+  font-size: 1rem;
+}
+.journal-title > * {
+  min-width: 0;
+}
+.journal-title > div {
+  display: block;
+}
+.journal-title .text-link {
+  white-space: normal;
+  max-width: 100%;
+}
+.thermal-lightbox {
+  margin: auto;
+}
+.signature-section:has(#signature-2[aria-selected="true"])
+  .signature-picture
+  img {
+  object-fit: contain;
+  background: #080b10;
+}
+/* Thermal service: retained sensor colours on a restrained technical surface. */
+.thermal-page {
+  background: #fff;
+}
+.thermal-opening {
+  padding: calc(var(--aga-header-height) + 55px) 0 55px;
+  background: #0b1424;
+  color: white;
+}
+.thermal-opening-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 70px;
+  align-items: center;
+}
+.thermal-opening .eyebrow {
+  color: #b3cce1;
+}
+.thermal-opening h1 {
+  font-size: clamp(3.6rem, 6vw, 6.3rem);
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+.thermal-opening h1 span {
+  color: #a7bfd4;
+}
+.thermal-opening h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.5;
+  max-width: 500px;
+}
+.thermal-opening p:not(.eyebrow) {
+  color: #c6d0dd;
+  max-width: 540px;
+  font-size: 1rem;
+}
+.thermal-opening .text-link {
+  display: block;
+  width: max-content;
+  color: #dbe8f3;
+  border-color: #8aa7c0;
+  margin-top: 18px;
+}
+.thermal-opening figure {
+  margin: 0;
+  min-width: 0;
+}
+.thermal-opening figure > .asset-image {
+  aspect-ratio: 1.4;
+  width: 100%;
+  background: #080b10;
+}
+.thermal-opening img {
+  object-fit: contain !important;
+}
+.thermal-opening figcaption {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: #a7b6c9;
+  margin-top: 16px;
+}
+.thermal-section-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: end;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+.thermal-section-heading h2 {
+  font-size: var(--aga-heading-section);
+  max-width: 800px;
+  margin-bottom: 0;
+}
+.thermal-section-heading > p,
+.thermal-section-heading > div > p:not(.eyebrow) {
+  font-size: 1rem;
+  color: #626b76;
+  max-width: 650px;
+}
+.thermal-introduction .thermal-section-heading {
+  align-items: start;
+  margin-bottom: 0;
+}
+.thermal-applications {
+  background: #f3f5f6;
+  padding-block: 40px;
+}
+.thermal-application {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 85px;
+  align-items: center;
+  padding-block: 40px;
+  border-bottom: 1px solid #d8dfe5;
+}
+.thermal-application:last-child {
+  border: 0;
+}
+.thermal-application:nth-child(even) {
+  grid-template-columns: 1fr 1.15fr;
+}
+.thermal-application:nth-child(even) figure {
+  order: 2;
+}
+.thermal-application figure {
+  margin: 0;
+  min-width: 0;
+}
+.thermal-application figure > .asset-image {
+  width: 100%;
+  height: 350px;
+  background: #080b10;
+}
+.thermal-application img {
+  object-fit: contain !important;
+}
+.thermal-application figcaption {
+  font-size: 0.8125rem;
+  color: #626b76;
+  margin-top: 12px;
+}
+.thermal-application h2 {
+  font-size: clamp(1.9rem, 3vw, 3rem);
+  letter-spacing: -0.045em;
+  margin-bottom: 23px;
+}
+.thermal-application p {
+  font-size: 1rem;
+  color: #626b76;
+}
+.application-follow {
+  padding-top: 20px;
+  border-top: 1px solid #cbd4dd;
+}
+.thermal-technology {
+  background: white;
+}
+.comparison-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+.comparison-options label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.875rem;
+}
+.comparison-options select {
+  font: inherit;
+  background: #f3f5f6;
+  border: 1px solid #cad4dc;
+  color: #252a31;
+  padding: 13px 40px 13px 15px;
+  min-height: 48px;
+  border-radius: 0;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #4c667a 50%),
+    linear-gradient(135deg, #4c667a 50%, transparent 50%);
+  background-position:
+    calc(100% - 20px) 21px,
+    calc(100% - 15px) 21px;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+.comparison-options [role="group"],
+.reference-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.comparison-options button,
+.reference-filters button {
+  font-size: 0.875rem;
+  padding: 12px 16px;
+  min-height: 46px;
+  border: 1px solid #bccad6;
+  color: #53687d;
+  background: transparent;
+}
+.comparison-options button[aria-pressed="true"],
+.reference-filters button[aria-pressed="true"] {
+  color: white;
+  background: #345f80;
+  border-color: #345f80;
+}
+.genuine-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  background: #0b1424;
+  padding: 20px;
+}
+.genuine-pair figure {
+  margin: 0;
+  min-width: 0;
+}
+.genuine-pair .asset-image {
+  height: 350px;
+  width: 100%;
+  background: #080b10;
+}
+.genuine-pair img {
+  object-fit: contain !important;
+}
+.genuine-pair figcaption {
+  color: #c5d2df;
+  font-size: 0.875rem;
+  margin-top: 15px;
+}
+.genuine-pair.single-view {
+  grid-template-columns: 1fr;
+}
+.genuine-pair.single-view .asset-image {
+  height: 420px;
+}
+.thermal-gallery {
+  background: #0b1424;
+  color: white;
+}
+.thermal-gallery .thermal-section-heading > p {
+  color: #bdcbd9;
+}
+.thermal-gallery .eyebrow {
+  color: #a5bfd4;
+}
+.reference-filters {
+  margin-bottom: 35px;
+}
+.thermal-gallery .reference-filters button {
+  color: #cad8e4;
+  border-color: #465c71;
+}
+.thermal-gallery .reference-filters button[aria-pressed="true"] {
+  background: #c8daea;
+  color: #0b1424;
+}
+.thermal-reference-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 25px;
+}
+.reference-tile {
+  text-align: left;
+  color: white;
+  background: transparent;
+  min-width: 0;
+}
+.reference-tile > .asset-image {
+  width: 100%;
+  height: 230px;
+  background: #080b10;
+}
+.reference-tile img {
+  object-fit: contain !important;
+}
+.reference-tile > span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8125rem;
+  color: #a6bfd4;
+  margin-top: 15px;
+}
+.reference-tile h3 {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  margin: 8px 0 0;
+}
+.thermal-gallery .caption {
+  color: #b6c3d0;
+  margin-top: 35px;
+  max-width: 1050px;
+}
+.thermal-lightbox {
+  width: min(1150px, 96vw);
+  max-width: 96vw;
+  max-height: 94svh;
+  padding: 0;
+  background: #0b1424;
+  color: white;
+  border: 1px solid #4a6277;
+  overflow: auto;
+}
+.thermal-lightbox::backdrop {
+  background: #03070df2;
+}
+.thermal-lightbox-inner {
+  position: relative;
+  padding: 55px 35px 30px;
+}
+.thermal-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  background: #243d54;
+  color: white;
+  min-height: 40px;
+}
+.technical-image-view {
+  height: min(52svh, 550px);
+  overflow: auto;
+  background: #03070d;
+}
+.technical-image-view > .asset-image {
+  height: 100%;
+  width: 100%;
+  background: #03070d;
+}
+.technical-image-view img {
+  object-fit: contain !important;
+}
+.technical-image-view.zoomed > .asset-image {
+  width: 180%;
+  height: 180%;
+  max-width: none;
+}
+.technical-image-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  margin-block: 15px;
+}
+.technical-image-controls .text-link {
+  color: white;
+  margin: 0;
+  border-color: #8caec8;
+}
+.technical-image-controls .icon-button {
+  background: #203c55;
+  color: white;
+}
+.technical-image-controls > span {
+  font-size: 0.875rem;
+}
+.reference-description {
+  border-top: 1px solid #42586c;
+  padding-top: 25px;
+}
+.reference-description .eyebrow {
+  color: #a7c0d6;
+}
+.reference-description h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+.reference-description p {
+  font-size: 1rem;
+  color: #c3ceda;
+  max-width: 950px;
+}
+.reference-description strong {
+  font-size: 0.875rem;
+  color: white;
+}
+.environment-section {
+  background: #f3f5f6;
+}
+.environment-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 40px;
+}
+.environment-list li {
+  padding-block: 18px;
+  border-top: 1px solid #cbd5dd;
+  font-size: 1rem;
+}
+.thermal-workflow ol {
+  counter-reset: workflow;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 40px;
+  list-style: none;
+  padding: 0;
+}
+.thermal-workflow li {
+  counter-increment: workflow;
+  border-top: 1px solid #c4d0db;
+  padding-top: 20px;
+}
+.thermal-workflow li::before {
+  content: counter(workflow, decimal-leading-zero);
+  font-size: 0.875rem;
+  color: #345f80;
+}
+.thermal-workflow h3 {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 20px 0 15px;
+}
+.thermal-workflow p {
+  color: #626b76;
+  font-size: 1rem;
+}
+.report-section {
+  background: #e9eef2;
+}
+.report-composition {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+  align-items: start;
+}
+.report-intro h2 {
+  font-size: var(--aga-heading-section);
+  margin-bottom: 25px;
+}
+.report-intro p:not(.eyebrow) {
+  font-size: 1rem;
+  color: #626b76;
+  max-width: 490px;
+}
+.sample-report {
+  background: white;
+  border: 1px solid #ccd7df;
+  padding: 30px;
+  box-shadow: 0 15px 40px #0b142410;
+  min-width: 0;
+}
+.sample-report header {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #345f80;
+  font-size: 0.8125rem;
+  color: #536b81;
+}
+.sample-report header strong {
+  font-weight: 500;
+}
+.report-title {
+  padding-block: 25px 10px;
+}
+.report-title h3 {
+  font-size: 1.7rem;
+  margin-bottom: 12px;
+}
+.report-title p {
+  font-size: 0.875rem;
+  color: #626b76;
+}
+.sample-report > .asset-image {
+  height: auto;
+  aspect-ratio: 702/284;
+  width: 100%;
+  background: #080b10;
+}
+.sample-report img {
+  object-fit: contain !important;
+}
+.sample-report dl {
+  margin-block: 20px;
+}
+.sample-report dl > div {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 15px;
+  padding-block: 14px;
+  border-bottom: 1px solid #dbe1e6;
+  font-size: 0.875rem;
+}
+.sample-report dt {
+  color: #607487;
+}
+.sample-report dd {
+  margin: 0;
+}
+.sample-report footer {
+  font-size: 0.8125rem;
+  color: #6d7b87;
+  padding-top: 15px;
+}
+.sample-report-detail h4 {
+  font-size: 1rem;
+  margin-block: 23px 10px;
+}
+.sample-report-detail p {
+  font-size: 0.9375rem;
+  color: #626b76;
+}
+.thermal-benefits ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 45px;
+  padding-left: 20px;
+  margin-block: 30px;
+}
+.thermal-benefits li {
+  font-size: 1rem;
+  padding-left: 4px;
+}
+.thermal-benefits details {
+  border-top: 1px solid #c6d2dc;
+  padding-block: 20px;
+}
+.thermal-benefits summary {
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+.thermal-enquiry {
+  background: #0b1424;
+  color: white;
+}
+.thermal-enquiry .eyebrow {
+  color: #a8bfd4;
+}
+.thermal-enquiry h2 {
+  font-size: var(--aga-heading-display);
+  margin-bottom: 30px;
+}
+.thermal-enquiry p:not(.eyebrow) {
+  color: #c4d1dd;
+  max-width: 760px;
+  font-size: 1.0625rem;
+}
+.thermal-enquiry .button {
+  margin-top: 20px;
+}
+.thermal-enquiry span {
+  display: block;
+  color: #a8b9c8;
+  font-size: 0.875rem;
+  margin-top: 25px;
+}
+.construction-delivery {
+  background: #eef2f5;
+}
+.frequency-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  margin-bottom: 55px;
+}
+.frequency-options button {
+  text-align: left;
+  background: transparent;
+  padding: 23px 0;
+  border-top: 2px solid #b9c7d2;
+  color: #626b76;
+}
+.frequency-options button[aria-pressed="true"] {
+  border-color: #345f80;
+  color: #1f3f59;
+}
+.frequency-options strong {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+.frequency-options span {
+  font-size: 1rem;
+  line-height: 1.65;
+  display: block;
+}
+.delivery-example {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 65px;
+  align-items: center;
+}
+.delivery-example h3 {
+  font-size: 2rem;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+.delivery-example p {
+  max-width: 480px;
+  color: #626b76;
+  font-size: 1rem;
+}
+.delivery-example pre {
+  font-family: monospace;
+  font-size: 0.9375rem;
+  line-height: 1.9;
+  color: #d9e5ef;
+  background: #0b1424;
+  border-left: 3px solid #7ca1be;
+  margin: 0;
+  padding: 30px;
+  overflow: auto;
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1100px) {
+  :root {
+    --aga-header-height: 78px;
+  }
+  .atelier-header .primary-nav {
+    padding-bottom: 25px;
+  }
+  .opening-title {
+    gap: 35px;
+  }
+  .opening-title h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+  }
+  .brand-editorial-layout {
+    gap: 40px;
+  }
+  .signature-editorial {
+    grid-template-columns: 0.3fr 1fr 1fr;
+    gap: 25px;
+  }
+  .thermal-opening-grid {
+    gap: 35px;
+  }
+  .thermal-section-heading {
+    gap: 40px;
+  }
+  .thermal-application {
+    gap: 40px;
+  }
+  .report-composition {
+    gap: 40px;
+  }
+  .thermal-reference-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .thermal-opening h1 {
+    font-size: 4rem;
+  }
+  .thermal-application figure > .asset-image {
+    height: 280px;
+  }
+  .frequency-options {
+    gap: 20px;
+  }
+  .portfolio-page .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .journal-timeline .timeline-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .industry-composition {
+    gap: 35px;
+  }
+  .signature-tabs strong {
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 767px) {
+  :root {
+    --aga-header-height: 74px;
+    --aga-page-gutter: 1.25rem;
+    --aga-heading-display: 2.35rem;
+    --aga-heading-section: 2.15rem;
+    --aga-section-space: 3.5rem;
+  }
+  .atelier-header .brand {
+    width: 172px;
+  }
+  .opening-scene,
+  .opening-composition {
+    min-height: 790px;
+    height: auto;
+  }
+  .opening-composition {
+    padding-top: 28px;
+  }
+  .opening-photograph {
+    height: 360px;
+    bottom: auto;
+  }
+  .opening-photograph img {
+    object-position: right center;
+  }
+  .opening-title {
+    display: block;
+    margin-top: 180px;
+    margin-bottom: 32px;
+  }
+  .opening-title h1 {
+    font-size: clamp(2.7rem, 10.8vw, 4rem);
+    margin-bottom: 28px;
+  }
+  .opening-aside p {
+    font-size: 1rem;
+  }
+  .opening-composition > .eyebrow {
+    font-size: 0.8125rem !important;
+    max-width: 300px;
+  }
+  .opening-bottom {
+    font-size: 0.8125rem;
+    gap: 15px;
+  }
+  .opening-bottom > span {
+    font-size: 0.75rem;
+    max-width: 150px;
+  }
+  .opening-scroll {
+    max-width: 130px;
+  }
+  .brand-editorial h2 {
+    font-size: 2.35rem;
+  }
+  .brand-editorial-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 30px;
+  }
+  .brand-statement .lead {
+    font-size: 1.25rem;
+  }
+  .brand-portrait {
+    margin-left: 10%;
+  }
+  .brand-portrait > .asset-image {
+    aspect-ratio: 5/4;
+  }
+  .signature-tabs {
+    gap: 15px;
+  }
+  .signature-tabs button {
+    padding-block: 18px;
+    gap: 10px;
+  }
+  .signature-tabs strong {
+    font-size: 1rem;
+  }
+  .signature-picture {
+    height: 290px;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .signature-editorial {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-block: 30px;
+  }
+  .signature-editorial h3 {
+    font-size: 2rem;
+  }
+  .signature-photo-label {
+    font-size: 0.8125rem;
+    bottom: 15px;
+    left: 20px;
+    max-width: calc(100% - 40px);
+  }
+  .industry-composition {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .industry-selector button {
+    font-size: 1rem;
+    min-height: 54px;
+  }
+  .industry-caption h3 {
+    font-size: 1.6rem;
+  }
+  .industry-caption > p {
+    font-size: 1rem;
+  }
+  .approach-grid h3::before {
+    margin-bottom: 0;
+  }
+  .approach-grid p {
+    font-size: 1rem;
+  }
+  .enquiry-editorial-grid {
+    gap: 20px;
+    grid-template-columns: 1fr;
+  }
+  .enquiry-editorial-grid p,
+  .enquiry-editorial-grid ul {
+    font-size: 1rem;
+  }
+  .closing-scene,
+  .closing-content {
+    min-height: 500px;
+  }
+  .closing-content h2 {
+    font-size: 2.8rem;
+  }
+  .closing-bottom {
+    display: block;
+  }
+  .closing-bottom p {
+    font-size: 1rem;
+  }
+  .closing-scene img {
+    object-position: 77% center;
+  }
+  .portfolio-opening h1 {
+    font-size: 2.8rem;
+  }
+  .portfolio-opening-bottom p {
+    font-size: 1rem;
+  }
+  .portfolio-opening-bottom .text-link {
+    white-space: normal;
+    max-width: 100%;
+  }
+  .portfolio-panorama,
+  .journal-panorama {
+    height: 300px;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+  .portfolio-gallery-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .portfolio-page .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .portfolio-page .gallery-item .asset-image,
+  .portfolio-page .gallery-item:first-child .asset-image {
+    aspect-ratio: 4/3;
+    min-height: 0;
+  }
+  .journal-title {
+    display: block;
+    margin-block: 25px;
+  }
+  .journal-title h1 {
+    font-size: 2.6rem;
+    margin-bottom: 25px;
+  }
+  .journal-title > div {
+    display: block;
+  }
+  .journal-register {
+    font-size: 0.75rem;
+    gap: 15px;
+  }
+  .journal-timeline .timeline-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+  .journal-timeline .timeline-tabs button {
+    font-size: 1rem;
+    padding-block: 15px;
+  }
+  .journal-timeline .timeline-panel {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .dossier-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .dossier-applications {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .dossier-benefits li,
+  .editorial-accordion details > p {
+    font-size: 1rem;
+  }
+  .editorial-accordion h3 {
+    font-size: 1.2rem;
+  }
+  .handover-editorial-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .handover-visual {
+    margin-left: 15%;
+  }
+  .preparation-editorial li {
+    font-size: 1rem;
+  }
+  .thermal-opening {
+    padding-top: calc(var(--aga-header-height) + 35px);
+    padding-bottom: 35px;
+  }
+  .thermal-opening-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .thermal-opening h1 {
+    font-size: 3.7rem;
+  }
+  .thermal-opening h2 {
+    font-size: 1.25rem;
+  }
+  .thermal-opening figure > .asset-image {
+    height: auto;
+    aspect-ratio: 1.4;
+    min-height: 0;
+  }
+  .thermal-opening .text-link {
+    font-size: 1rem;
+  }
+  .thermal-section-heading {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 30px;
+  }
+  .thermal-section-heading h2 {
+    font-size: 2.2rem;
+  }
+  .thermal-section-heading > p {
+    margin: 0;
+  }
+  .thermal-application,
+  .thermal-application:nth-child(even) {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-block: 30px;
+  }
+  .thermal-application:nth-child(even) figure {
+    order: 0;
+  }
+  .thermal-application figure > .asset-image {
+    height: 270px;
+  }
+  .thermal-application h2 {
+    font-size: 2rem;
+    margin-bottom: 18px;
+  }
+  .thermal-applications {
+    padding-block: 20px;
+  }
+  .comparison-options {
+    align-items: start;
+    flex-direction: column;
+  }
+  .comparison-options select {
+    max-width: 100%;
+  }
+  .comparison-options [role="group"] {
+    gap: 7px;
+  }
+  .comparison-options button {
+    font-size: 0.875rem;
+    padding: 12px;
+  }
+  .genuine-pair {
+    gap: 16px;
+    padding: 16px;
+    grid-template-columns: 1fr;
+  }
+  .genuine-pair .asset-image {
+    height: 250px;
+  }
+  .genuine-pair.single-view .asset-image {
+    height: 320px;
+  }
+  .thermal-reference-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .reference-tile > .asset-image {
+    height: 250px;
+  }
+  .reference-tile h3 {
+    font-size: 1.25rem;
+  }
+  .reference-filters {
+    gap: 8px;
+  }
+  .reference-filters button {
+    padding: 10px 12px;
+  }
+  .thermal-lightbox-inner {
+    padding: 55px 18px 25px;
+  }
+  .technical-image-view {
+    height: 35svh;
+  }
+  .technical-image-controls {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .technical-image-controls .text-link {
+    font-size: 0.875rem;
+  }
+  .reference-description h3 {
+    font-size: 1.5rem;
+  }
+  .environment-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 0 25px;
+  }
+  .environment-list li {
+    font-size: 1rem;
+    padding-block: 16px;
+  }
+  .thermal-workflow ol {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .thermal-workflow h3 {
+    font-size: 1.25rem;
+    margin-block: 12px;
+  }
+  .report-composition {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .report-intro h2 {
+    font-size: 2.2rem;
+  }
+  .sample-report {
+    padding: 20px;
+  }
+  .sample-report header {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .sample-report dl > div {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+  .thermal-benefits ul {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .thermal-enquiry h2 {
+    font-size: 2.4rem;
+  }
+  .thermal-enquiry p:not(.eyebrow) {
+    font-size: 1rem;
+  }
+  .frequency-options {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 35px;
+  }
+  .frequency-options strong {
+    font-size: 1.125rem;
+  }
+  .frequency-options span {
+    font-size: 1rem;
+  }
+  .delivery-example {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .delivery-example pre {
+    padding: 22px;
+    font-size: 0.8125rem;
+  }
+  .footer-signature {
+    gap: 25px;
+  }
+  .atelier-footer .footer-grid {
+    gap: 30px;
+    padding-block: 30px;
+  }
+  .atelier-footer .footer-disclosure {
+    font-size: 0.8125rem;
+  }
+  .footer-colophon > .wrap {
+    font-size: 0.8125rem;
+    gap: 10px;
+    padding-block: 20px;
+  }
+  .mega-service p {
+    font-size: 0.875rem;
+  }
+  .mega-service h3 {
+    font-size: 1rem;
+  }
+  .mega-service > .asset-image {
+    min-height: 110px;
+  }
+  .mega-index {
+    font-size: 0.75rem;
+  }
+  .chapter-heading h2,
+  .business-editorial h2,
+  .practice-title h2 {
+    font-size: 2.25rem;
+  }
+}
+@media (max-width: 374px) {
+  .opening-title h1 {
+    font-size: 2.7rem;
+  }
+  .opening-title {
+    margin-top: 160px;
+  }
+  .opening-scene,
+  .opening-composition {
+    min-height: 830px;
+  }
+  .thermal-opening h1 {
+    font-size: 3.2rem;
+  }
+  .thermal-opening .button {
+    padding-inline: 20px;
+    font-size: 0.875rem;
+  }
+  .thermal-application figure > .asset-image {
+    height: 230px;
+  }
+  .environment-list {
+    grid-template-columns: 1fr;
+  }
+  .frequency-options {
+    grid-template-columns: 1fr;
+  }
+  .portfolio-opening h1 {
+    font-size: 2.5rem;
+  }
+  .journal-title h1 {
+    font-size: 2.4rem;
+  }
+  .reference-filters button {
+    font-size: 0.8125rem;
+  }
+  .sample-report {
+    padding: 17px;
+  }
+  .atelier-footer .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .signature-tabs strong {
+    font-size: 0.9375rem;
+  }
+}
+@media (max-width: 767px) {
+  .thermal-opening-grid > div {
+    display: contents;
+  }
+  .thermal-opening-grid {
+    gap: 20px;
+  }
+  .thermal-opening figure {
+    grid-row: 3;
+    margin-bottom: 8px;
+  }
+  .thermal-opening h1 {
+    margin-bottom: 8px;
+  }
+  .thermal-opening h2 {
+    margin-bottom: 0;
+  }
+  .thermal-opening .text-link {
+    margin-top: 0;
+  }
+  .thermal-reference-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 16px;
+  }
+  .reference-tile > .asset-image {
+    height: 150px;
+  }
+  .reference-tile h3 {
+    font-size: 1rem;
+  }
+  .reference-tile > span {
+    font-size: 0.8125rem;
+  }
+  .reference-tile > span svg {
+    flex-shrink: 0;
+  }
+  .thermal-reference-grid .asset-image {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media (max-width: 374px) {
+  .thermal-reference-grid {
+    grid-template-columns: 1fr;
+  }
+  .reference-tile > .asset-image {
+    height: 220px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+  .opening-photograph img,
+  .opening-title h1 {
+    animation: none !important;
+  }
+}
+.technical-industry > .asset-image, .mega-service[href*="pest-monitoring"] > .asset-image{background:#080b10}.technical-industry img,.mega-service[href*="pest-monitoring"] img{object-fit:contain}.signature-tabs button[aria-selected="true"]>span{color:#a6c7e2}.opening-bottom>span{max-width:55%;overflow-wrap:anywhere}
