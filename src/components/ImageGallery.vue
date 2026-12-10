@@ -5,18 +5,33 @@ import AssetImage from "./AssetImage.vue";
 const items = [
   {
     src: "images/aerial/architecture.webp",
-    title: "Architecture in context",
-    alt: "Illustrative Singapore waterfront architecture",
+    title: "Architecture",
+    alt: "AI-generated Singapore waterfront architecture",
   },
   {
-    src: "images/home/drone-hero.webp",
-    title: "A different point of view",
-    alt: "Illustrative enterprise drone over Singapore",
+    src: "images/aerial/residential-architecture.webp",
+    title: "Commercial property",
+    alt: "Representative residential architecture photograph by Alex Qian / Pexels",
+  },
+  {
+    src: "images/aerial/urban-landscape.webp",
+    title: "Urban landscapes",
+    alt: "Representative Singapore urban panorama by Ravish Maqsood / Pexels",
+  },
+  {
+    src: "images/aerial/infrastructure.webp",
+    title: "Infrastructure",
+    alt: "Representative Singapore bridge photograph by Hiroyuki Nakamaru / Pexels",
   },
   {
     src: "images/construction/site.webp",
-    title: "Development at scale",
-    alt: "Illustrative construction site with tower cranes",
+    title: "Construction",
+    alt: "AI-generated illustrative construction site",
+  },
+  {
+    src: "images/home/drone-hero.webp",
+    title: "Cinematic aerial imaging",
+    alt: "AI-generated illustrative drone and skyline",
   },
 ];
 const dialog = ref<HTMLDialogElement>(),
@@ -63,8 +78,9 @@ onBeforeUnmount(() => {
     </button>
   </div>
   <p class="caption">
-    AI-generated illustrative imagery. These are not AGA operations or completed
-    client projects.
+    Representative photographs: Alex Qian, Ravish Maqsood and Hiroyuki Nakamaru
+    / Pexels. Architecture, construction and drone scenes are AI-generated
+    illustrations. No image is presented as an AGA project.
   </p>
   <dialog
     ref="dialog"
@@ -102,7 +118,7 @@ onBeforeUnmount(() => {
         <p>
           {{ items[selected]!.title
           }}<small
-            >Illustrative image · {{ selected + 1 }} of
+            >Representative / illustrative image · {{ selected + 1 }} of
             {{ items.length }}</small
           >
         </p>

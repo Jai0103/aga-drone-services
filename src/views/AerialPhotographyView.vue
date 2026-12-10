@@ -19,12 +19,12 @@ useScrollReveal();
   <div class="portfolio-page">
     <header class="portfolio-opening">
       <div class="wrap">
-        <p class="eyebrow">01 / Aerial photography & videography</p>
-        <h1>Capture more.<br /><span>See beyond.</span></h1>
+        <p class="eyebrow">Commercial Aerial Imaging</p>
+        <h1>Exceptional Views.<br /><span>Powerful Visual Stories.</span></h1>
         <div class="portfolio-opening-bottom">
           <p>{{ service.description }}</p>
           <a class="text-link" :href="company.contact"
-            >Discuss your creative brief</a
+            >Discuss Your Aerial Imaging Project</a
           >
         </div>
       </div>
@@ -41,7 +41,7 @@ useScrollReveal();
       <div class="wrap">
         <div class="portfolio-gallery-heading">
           <p class="eyebrow">The photographic collection</p>
-          <h2>Space. Scale.<br />A sense of place.</h2>
+          <h2>Architecture. Infrastructure.<br />Commercial character.</h2>
           <p>
             Architecture in context. Developments at scale. A visual direction
             for the story your business needs to tell. Select an image to
@@ -52,18 +52,7 @@ useScrollReveal();
       </div>
     </section>
     <ServiceContent :service="service" variant="aerial" />
-    <section class="section portfolio-film">
-      <div class="wrap">
-        <p class="eyebrow">Moving perspectives</p>
-        <h2>Let the setting<br />speak for itself.</h2>
-        <p>
-          Movement can connect a property to its surroundings, reveal an
-          architectural detail or introduce the scale of a development. The
-          sequence should serve the story.
-        </p>
-        <VideoShowcase />
-      </div>
-    </section>
+
     <ServicePlanning :service="service" /><ApproachSection /><FAQSection
       :items="details[service.slug]!.faqs"
       :title="'The details,\nconsidered.'"

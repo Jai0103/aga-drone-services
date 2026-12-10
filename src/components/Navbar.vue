@@ -127,7 +127,7 @@ onBeforeUnmount(() => {
               >
             </div>
             <div class="wrap mega-foot">
-              <span>Illustrative imagery · Not AGA operations</span
+              <span>Representative / historical imagery · Not AGA projects</span
               ><a :href="company.contact">Discuss your requirements</a>
             </div>
           </div>
@@ -138,7 +138,7 @@ onBeforeUnmount(() => {
           :href="link.href"
           >{{ link.label }}</a
         >
-        <a class="nav-contact" :href="company.contact">Make an enquiry</a>
+        <a class="nav-contact" :href="company.contact">Discuss Your Project</a>
       </nav>
     </div>
   </header>

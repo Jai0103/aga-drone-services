@@ -2,6 +2,7 @@
 import AssetImage from "../components/AssetImage.vue";
 import ServiceContent from "../components/ServiceContent.vue";
 import ComparisonSlider from "../components/ComparisonSlider.vue";
+import ConstructionDelivery from "../components/ConstructionDelivery.vue";
 import ProgressTimeline from "../components/ProgressTimeline.vue";
 import ServicePlanning from "../components/ServicePlanning.vue";
 import ApproachSection from "../components/ApproachSection.vue";
@@ -18,18 +19,25 @@ useScrollReveal();
   <div class="construction-page">
     <header class="journal-opening">
       <div class="wrap">
-        <p class="eyebrow">02 / Construction project progress monitoring</p>
+        <p class="eyebrow">Aerial Construction Documentation</p>
         <div class="journal-title">
-          <h1>Every milestone.<br /><span>A better perspective.</span></h1>
+          <h1>
+            Every Stage. Every Milestone.<br /><span>Clearly Documented.</span>
+          </h1>
           <div>
             <p>{{ service.description }}</p>
             <RouterLink
               class="text-link"
               :to="{ path: $route.path, hash: '#comparison' }"
-              >See progress in perspective</RouterLink
+              >Compare illustrative stages</RouterLink
             >
           </div>
         </div>
+        <a
+          class="text-link journal-enquiry"
+          href="https://www.apolloglobalacademy.com/aga-contact-us/"
+          >Discuss Your Construction Project</a
+        >
         <div class="journal-register">
           <span>VISUAL DOCUMENTATION</span><span>REPEAT VIEWPOINTS</span
           ><span>MILESTONE RECORDS</span>
@@ -73,9 +81,10 @@ useScrollReveal();
         <ProgressTimeline />
       </div>
     </section>
-    <ServiceContent :service="service" variant="construction" /><ServicePlanning
+    <ConstructionDelivery /><ServiceContent
       :service="service"
-    /><ApproachSection /><FAQSection
+      variant="construction"
+    /><ServicePlanning :service="service" /><ApproachSection /><FAQSection
       :items="details[service.slug]!.faqs"
       :title="'Clear expectations.\nBetter records.'"
     /><ContactCTA />

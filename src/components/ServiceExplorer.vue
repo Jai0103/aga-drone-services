@@ -57,8 +57,12 @@ function keys(event: KeyboardEvent, index: number) {
             :src="services[active]!.image"
             :alt="services[active]!.alt" /></Transition
         ><span class="signature-photo-label"
-          >AI-generated illustration /
-          {{ details[services[active]!.slug]!.tags.join(" · ") }}</span
+          >{{
+            active === 2
+              ? "Historical inspection reference · Not an AGA project"
+              : "Illustrative scene"
+          }}
+          / {{ details[services[active]!.slug]!.tags.join(" · ") }}</span
         >
       </div>
       <div class="signature-editorial">
@@ -67,9 +71,13 @@ function keys(event: KeyboardEvent, index: number) {
         <div>
           <p>{{ services[active]!.description }}</p>
           <p class="signature-value">{{ services[active]!.benefit }}</p>
-          <RouterLink class="text-link" :to="'/' + services[active]!.slug"
-            >Discover the service</RouterLink
-          >
+          <RouterLink class="text-link" :to="'/' + services[active]!.slug">{{
+            [
+              "Explore Aerial Imaging",
+              "Explore Construction Monitoring",
+              "Explore Thermal Monitoring",
+            ][active]
+          }}</RouterLink>
         </div>
       </div>
     </div>

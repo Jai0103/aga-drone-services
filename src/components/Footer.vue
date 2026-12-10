@@ -45,8 +45,9 @@ import { services } from "../data/services";
           for your team.
         </p>
         <p class="footer-disclosure">
-          Scene imagery is illustrative. No completed client projects are
-          represented.
+          Representative photography, labelled illustrations and approved
+          historical inspection references are used. Historical images are not
+          AGA projects.
         </p>
       </div>
     </div>

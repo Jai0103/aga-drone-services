@@ -11,9 +11,9 @@ The repository contains four pages and a custom not-found view:
 - `#/` — Drone Services Overview
 - `#/aerial-photography` — Aerial Photography & Videography
 - `#/construction-monitoring` — Construction Project Progress Monitoring
-- `#/pest-monitoring` — Drone Pest Control Monitoring
+- `#/pest-monitoring` — Drone Pest Control & Thermal Monitoring
 
-The intended URL after approved publication is **https://Jai0103.github.io/aga-drone-services/**. This URL is not proof that publication has happened. Hash routing keeps direct service links and refreshes compatible with GitHub Pages. An unknown hash route shows the custom not-found view; a server URL outside the repository path is handled by GitHub's own 404 page.
+The GitHub Pages URL is **https://Jai0103.github.io/aga-drone-services/**. This URL is not proof that publication has happened. Hash routing keeps direct service links and refreshes compatible with GitHub Pages. An unknown hash route shows the custom not-found view; a server URL outside the repository path is handled by GitHub's own 404 page.
 
 ## Build checks and publication
 
@@ -44,13 +44,13 @@ Leave the publish checkbox unchecked to run a manual build-only check. Publishin
 
 `src/data/company.ts` holds verified corporate navigation and contact links. `src/data/services.ts` holds service summaries, applications and workflow copy. `src/data/serviceDetails.ts` holds expanded scope, handover descriptions, preparation checklists and FAQs. Shared components handle design and interactions. Each page is a separate view under `src/views/`.
 
-`src/assets/styles/main.css` loads Tailwind and `premium.css`, the redesigned visual system. The new design uses a split cinematic hero, oversized Manrope headings, Inter body text, ink navy `#080E17`, steel-blue surfaces, ice-blue accents `#B8CEFF`, white and cool grey. It is an independent design rather than a reproduction of the corporate website layout. The original logo is unchanged. Body text is at least 16px; smaller labels are secondary information. Menu breakpoints accommodate the full corporate navigation.
+`src/assets/styles/main.css` loads Tailwind and `premium.css`, `design-tokens.css`, `atelier.css` and the final `enhancement.css` overrides. The new design uses a split cinematic hero, restrained Manrope headings, Inter body text, ink navy `#080E17`, steel-blue surfaces, ice-blue accents `#B8CEFF`, white and cool grey. It is an independent design rather than a reproduction of the corporate website layout. The original logo is unchanged. Body text is at least 16px; smaller labels are secondary information. Menu breakpoints accommodate the full corporate navigation.
 
 `vite.config.ts` sets `base: '/aga-drone-services/'`. Shared image URLs use `import.meta.env.BASE_URL`. CSS font paths are rewritten by Vite to the configured base. If the repository name changes, update `base` and the documentation before rebuilding.
 
 ## Accessibility and interactions
 
-Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. The redesigned home page adds a keyboard-operable service explorer. Service pages include sticky section navigation, detailed handover previews, preparation checklists and native expandable FAQs. Anchor positions account for both the fixed header and section navigation. Animation respects `prefers-reduced-motion`. Video is a clearly identified static placeholder. Enquiry buttons open the official contact page; they do not pretend to submit data.
+Native links and buttons, keyboard focus indicators, skip link, keyboard-operable service menu, Escape closure, native modal gallery with focus restoration, arrow-key image navigation, native range comparison control and keyboard tabs for construction milestones are implemented. The redesigned home page adds a keyboard-operable service explorer. Service pages include sticky section navigation, detailed handover previews, preparation checklists and native expandable FAQs. Anchor positions account for both the fixed header and section navigation. Animation respects `prefers-reduced-motion`. No video player is shown until approved footage is available. Enquiry buttons open the official contact page; they do not pretend to submit data.
 
 ## Content status
 
@@ -92,3 +92,7 @@ For a developer environment only: Node.js 24, `npm ci`, `npm run dev`, `npm run 
 - Approve public publication separately from source-code creation.
 
 See `QA-REPORT.md` for checks actually performed and remaining limitations.
+
+## Thermal enhancement — December 2026
+
+Four revised pages include an expanded aerial gallery, six distinct construction stage diagrams, recurring capture options, a thermal reference gallery with filtering and enlargement, genuine thermal/visible-light pairs and an illustrative report record. Selected anonymised historical photographs were approved for public reuse by the owner. They are not AGA project examples. Original reports, site identifiers, financial figures and private source inventories are excluded. See ASSET-SOURCES.md and QA-REPORT.md.

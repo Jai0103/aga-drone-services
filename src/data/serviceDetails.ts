@@ -16,10 +16,10 @@ export interface ServiceDetail {
 }
 export const details: Record<string, ServiceDetail> = {
   "aerial-photography": {
-    introTitle: "Show the space.\nTell the whole story.",
+    introTitle: "Capture What Ground-Level\nPerspectives Cannot.",
     audience: "For property, development and corporate communications teams",
     summary:
-      "Aerial imagery adds a sense of scale, location and connection that ground-level photography cannot always provide. We shape the capture around your audience, your channels and the story you need to tell.",
+      "Aerial imagery reveals the relationship between architecture, infrastructure and the surrounding environment. Our photography and videography support commercial marketing, property presentations and project documentation.",
     purpose:
       "Create a visual library with a clear role in your communications, from a development presentation to an architectural feature or corporate film.",
     tags: ["Aerial photography", "Cinematic footage", "Property showcases"],
@@ -89,10 +89,10 @@ export const details: Record<string, ServiceDetail> = {
     ],
   },
   "construction-monitoring": {
-    introTitle: "A project record.\nWith the bigger picture.",
+    introTitle: "A Complete Perspective of\nYour Project’s Development.",
     audience: "For developers, contractors and project management teams",
     summary:
-      "Periodic aerial capture creates a consistent visual record of a changing site. Agreed viewpoints and organised files help your team explain what has changed and locate the material it needs for the next update.",
+      "Construction projects evolve continuously. Scheduled aerial views of agreed work areas help teams compare visible developments, communicate progress and maintain an organised project record.",
     purpose:
       "Support project communication with repeatable visual evidence, rather than an unstructured collection of photographs from different locations and dates.",
     tags: ["Repeat site visits", "Progress comparison", "Milestone records"],
@@ -162,75 +162,100 @@ export const details: Record<string, ServiceDetail> = {
     ],
   },
   "pest-monitoring": {
-    introTitle: "Reach the view.\nInform the next inspection.",
-    audience: "For pest management and facilities professionals",
+    introTitle: "A More Informed Approach to\nPest and Vector Monitoring.",
+    audience: "For pest, vector, municipal and facilities teams",
     summary:
-      "Rooftops, gutters and drainage features can be difficult to review from ground level. Drone-assisted visual monitoring helps your team see selected areas, keep a record and decide where a closer inspection should be prioritised.",
+      "Thermal cameras reveal differences in apparent surface temperature. Combined with visible-light context and professional review, these observations help teams prioritise ground inspection across extensive outdoor environments.",
     purpose:
-      "Add an aerial observation layer to an existing pest management programme, with visible features documented for professional review and follow-up.",
-    tags: ["Rooftop visibility", "Drainage review", "Annotated observations"],
+      "Ground teams remain responsible for verification, treatment and specialist pest management.",
+    tags: [
+      "Night-time thermal inspection",
+      "Environmental observations",
+      "Targeted follow-up",
+    ],
     scope: [
       {
-        title: "Target the areas of concern",
-        text: "Define the roof zones, gutters, drainage features and access limitations with the site team. The capture plan focuses on visible features that may warrant further review.",
+        title: "Monitoring objective",
+        text: "Define the area, known concerns, suitable operating period, capture requirements and agreed frequency.",
       },
       {
-        title: "Record observations clearly",
-        text: "Use selected images and agreed labels to identify example locations or potential concerns. Location references depend on available information and are not automatically survey-grade coordinates.",
+        title: "Operational feasibility",
+        text: "Review access, airspace, equipment, weather, target visibility and necessary permissions. Night operations are subject to the applicable requirements.",
       },
       {
-        title: "Connect observations to action",
-        text: "Hand over the visual record to the client’s pest management or facilities team. They decide whether a physical inspection, maintenance action or specialist assessment is necessary.",
+        title: "Interpretation and follow-up",
+        text: "Review thermal signatures alongside visible context. Document observations and limitations for the qualified team; do not treat every warm feature as a pest.",
       },
     ],
     preparation: [
-      "Building address, site access and a facilities contact",
-      "Known concern areas, roof plans or location references where available",
-      "Previous visual records and the requested monitoring frequency",
-      "The professional team responsible for reviewing and acting on observations",
+      "Project location and authorised site contact",
+      "Required service and intended pest or environmental application",
+      "Preferred schedule and monitoring frequency",
+      "Required deliverables and follow-up arrangements",
     ],
     handover: [
       {
-        name: "Area-by-area photo record",
+        name: "Thermal and visible-light records",
         detail:
-          "Selected photographs of the agreed roof and external monitoring areas.",
-        type: "VISUAL RECORD",
+          "Selected images with agreed monitoring references and original observation annotations where appropriate.",
+        type: "IMAGERY",
       },
       {
-        name: "Annotated observation images",
+        name: "Observation summaries",
         detail:
-          "Visible features or potential review areas highlighted for professional follow-up.",
-        type: "ANNOTATIONS",
+          "A structured record of the observation, uncertainty and recommended ground verification.",
+        type: "REPORT",
       },
       {
-        name: "Periodic comparison set",
+        name: "Recurring monitoring comparison",
         detail:
-          "Organised monitoring records to support review of visible changes over time.",
+          "Agreed records across visits and follow-up status supplied by the responsible team.",
         type: "FOLLOW-UP",
       },
     ],
     boundary:
-      "Aerial images cannot independently confirm mosquito breeding, diagnose an infestation or detect all pests. Concealed areas, small features and image resolution limit what can be seen. This service does not include pesticide spraying, pest treatment or elimination.",
+      "Thermal monitoring complements conventional inspection. It does not confirm mosquito breeding, see underground or replace pest treatment. Weather, viewing distance, target visibility and sensor capability affect interpretation.",
     faqs: [
       {
-        question: "Can a drone confirm mosquito breeding?",
+        question: "Can thermal drones detect rodent activity at night?",
         answer:
-          "No. Images may show visible conditions that merit follow-up, such as potential water accumulation. Confirmation requires appropriate inspection and professional assessment. A photograph alone is not evidence that mosquitoes are breeding.",
+          "Thermal imaging can highlight heat signatures associated with potential rodent activity under suitable conditions. Findings depend on visibility, the environment, sensor capability and professional interpretation.",
       },
       {
-        question: "Does this replace our pest control provider?",
+        question: "Can drones identify rodent burrows?",
         answer:
-          "No. It supports pest management and facilities professionals with another source of visual information. Their inspections, interpretation, treatment decisions and follow-up responsibilities remain essential.",
+          "Inspections may help identify potential burrow locations or areas associated with activity. Physical inspection may be needed to confirm active burrows; thermal cameras do not see underground.",
       },
       {
-        question: "Can you see inside gutters or covered areas?",
+        question: "Can drones identify stagnant water?",
         answer:
-          "Coverage depends on the viewing angle, obstructions, image detail and safe flight positions. Covered gutters, concealed drains and internal spaces may not be visible. Any unseen area requires another appropriate inspection method.",
+          "Thermal and visible-light imagery may assist in identifying potential water accumulation. Suitability depends on environmental and imaging conditions.",
       },
       {
-        question: "Will every image be marked as a problem?",
+        question: "Can thermal drones confirm mosquito breeding?",
         answer:
-          "No. Annotation should distinguish a visible feature, a potential concern and a limitation. Labels identify areas for review; they should not turn an unconfirmed observation into a diagnosis or a verified defect.",
+          "No. Aerial imagery can support the identification of potential breeding conditions, but confirmation requires appropriate inspection by qualified personnel.",
+      },
+      {
+        question: "Can monitoring be conducted regularly?",
+        answer:
+          "Recurring monitoring can be arranged around the operational area, objectives, frequency and applicable aviation requirements.",
+      },
+      {
+        question:
+          "Does the service replace conventional pest control inspections?",
+        answer:
+          "No. Drone-assisted monitoring provides supplementary observations to support targeted ground inspection and existing pest management programmes.",
+      },
+      {
+        question: "Do you provide pesticide spraying or pest treatment?",
+        answer:
+          "This service focuses on thermal and visual monitoring, observation documentation and inspection support. Pest treatment and pesticide application are not included.",
+      },
+      {
+        question: "Are night-time drone operations subject to approval?",
+        answer:
+          "All operations are subject to applicable aviation requirements, feasibility, safety assessments and necessary approvals.",
       },
     ],
   },
@@ -239,12 +264,12 @@ export const overviewFaqs: FAQ[] = [
   {
     question: "Which drone service is right for our project?",
     answer:
-      "Start with the decision or communication you need to support. Choose aerial imagery for visual storytelling, construction monitoring for a repeatable project record, or pest monitoring support for selected hard-to-access external areas. We can help define a suitable scope from your site and intended outputs.",
+      "Choose aerial imaging for commercial storytelling, construction monitoring for scheduled project records, or Drone Pest Control & Thermal Monitoring for supplementary thermal and visual observations. Discuss your location and intended outputs so the scope can be assessed.",
   },
   {
     question: "What information should we include in an enquiry?",
     answer:
-      "Share the site address, your objectives, preferred dates, access arrangements and intended deliverables. For repeat visits, include the proposed frequency. Do not send confidential client material through a public repository or prototype.",
+      "Include the project location, required drone service, intended application, preferred schedule, monitoring frequency and required deliverables. Use the official AGA contact page to discuss your brief.",
   },
   {
     question: "Can an operation take place at any Singapore location?",
@@ -254,7 +279,7 @@ export const overviewFaqs: FAQ[] = [
   {
     question: "Are the photographs on this website actual AGA projects?",
     answer:
-      "The scene images in this marketing prototype are AI-generated illustrations. They demonstrate the visual direction and proposed applications. They are not completed AGA operations, client projects or evidence of actual site conditions.",
+      "The website uses credited representative photographs, labelled AI-generated illustrations and approved historical thermal inspection references. Historical references demonstrate monitoring applications; they are not presented as AGA projects or current findings.",
   },
   {
     question: "How are scope, turnaround and pricing confirmed?",
